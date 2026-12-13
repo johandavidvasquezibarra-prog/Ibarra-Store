@@ -21,9 +21,9 @@ export function TarjetaProducto({ p, prioridad = false, sizes }: { p: Producto; 
         </p>
         <h3 className="line-clamp-1 text-[14px] font-semibold text-crema sm:text-[15px]">{p.nombre}</h3>
         <p className="line-clamp-1 text-xs text-crema-muted">{p.color}</p>
-        <div className="flex items-end justify-between gap-2 pt-1">
+        <div className="pt-1">
           <Precio valor={p.precio} anterior={p.precioAnterior} className="text-[13px] sm:text-sm" />
-          <span className="shrink-0 text-[10px] text-crema-muted/80">Ref. {p.referencia}</span>
+          <p className="mt-1 text-[10px] text-crema-muted/80">Ref. {p.referencia}</p>
         </div>
       </div>
     </Link>
