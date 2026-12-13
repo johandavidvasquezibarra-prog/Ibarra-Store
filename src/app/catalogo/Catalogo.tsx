@@ -4,7 +4,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { IconoBuscar, IconoCerrar } from "@/components/iconos";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
-import { categoriaVacia, categoriasConProductos, coincideBusqueda, nombreCategoria, productos } from "@/lib/catalogo";
+import { categoriaVacia, categoriasConProductos, coincideBusqueda, esDeGenero, generos, nombreCategoria, productos } from "@/lib/catalogo";
 
 const POR_PAGINA = 24;
 type Orden = "destacados" | "precio-asc" | "precio-desc" | "nombre";
@@ -20,6 +20,7 @@ export function Catalogo() {
   const [q, setQ] = useState(params.get("q") ?? "");
   const categoria = params.get("categoria") ?? "";
   const marca = params.get("marca") ?? "";
+  const genero = params.get("genero") ?? "";
   const orden = (params.get("orden") as Orden) || "destacados";
   const soloDisponibles = params.get("disponibles") === "1";
   const qDiferida = useDeferredValue(q);
@@ -55,6 +56,7 @@ export function Catalogo() {
     let lista = productos.filter(
       (p) =>
         (!categoria || p.categoria === categoria) &&
+        esDeGenero(p, genero) &&
         (!marca || p.marca === marca) &&
         (!soloDisponibles || p.disponibilidad !== "agotado") &&
         coincideBusqueda(p, qDiferida),
@@ -65,7 +67,7 @@ export function Catalogo() {
     if (orden === "nombre") lista = [...lista].sort((a, b) => a.nombre.localeCompare(b.nombre, "es"));
     if (orden === "destacados") lista = [...lista].sort((a, b) => Number(b.destacado) - Number(a.destacado));
     return lista;
-  }, [categoria, marca, soloDisponibles, qDiferida, orden]);
+  }, [categoria, genero, marca, soloDisponibles, qDiferida, orden]);
 
   // Carga progresiva al hacer scroll
   useEffect(() => {
@@ -77,7 +79,7 @@ export function Catalogo() {
   }, [resultado.length]);
 
   const visibles = resultado.slice(0, limite);
-  const hayFiltros = Boolean(categoria || marca || q || soloDisponibles);
+  const hayFiltros = Boolean(categoria || genero || marca || q || soloDisponibles);
   const chip = (activo: boolean) =>
     `shrink-0 rounded-full border px-4 py-2 text-[13px] font-medium transition ${
       activo ? "border-oro-400 bg-oro-400 text-cafe-950" : "border-white/10 text-crema/85 hover:border-oro-500/50"
@@ -105,6 +107,22 @@ export function Catalogo() {
             </button>
           )}
         </label>
+        {/* Dama / Hombre */}
+        <div className="mt-3 grid grid-cols-3 rounded-full border border-white/10 bg-cafe-900 p-1 sm:inline-grid sm:w-auto" role="group" aria-label="Para quién">
+          {[{ id: "", nombre: "Todos" }, ...generos].map((g) => (
+            <button
+              key={g.id || "todos"}
+              type="button"
+              aria-pressed={genero === g.id}
+              onClick={() => actualizar({ genero: g.id })}
+              className={`rounded-full px-5 py-2 text-[13px] font-semibold uppercase tracking-[0.14em] transition ${
+                genero === g.id ? "bg-oro-400 text-cafe-950 shadow" : "text-crema/80 hover:text-crema"
+              }`}
+            >
+              {g.nombre}
+            </button>
+          ))}
+        </div>
         <div className="scroll-oculto -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0" role="group" aria-label="Categorías">
           <button type="button" className={chip(!categoria)} onClick={() => actualizar({ categoria: "" })}>
             Todo

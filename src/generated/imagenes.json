@@ -36,6 +36,55 @@
   "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQABAAA4BaJYwCdAD2OuySegAA/u7HIiPJkN1caaehpJthqy2jcTIewAA=",
   "mtime": 1797134985744.057
  },
+ "balenciaga-track-rosa-2": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQABAAA4BaJQBOgB7HYGtoKAAA/uwH8EeTIzHaDNGB10UpQ1gmzQVlNH5KKXTGhfS5uaT6Hrpu1JN9f7pQAA==",
+  "mtime": 1797188035431.1174
+ },
+ "balenciaga-track-rosa": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQABAAA4BaJQBOgB7Hgt5xSAD+7Cmh9VKV6wC8vTWN7VqYcD8DMXMp4v9kOeUQo826gefUhvjef+u/AAA=",
+  "mtime": 1797188035430.225
+ },
+ "celine-tenis-plataforma-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(56,40,24)",
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQABAAA4BaJYwCdAD2O++hiZTrUAD+7qkQ18f4/FiVXFQb5//YRoxlj0K67ei4Q3fGb7A28JQi4DEd4Iuf9gFgAAA=",
+  "mtime": 1797188035448.848
+ },
+ "chanel-cc-runner-plata-blanco": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQABAAA4BaJYwCdAD2PIx/oXB8AP7uxyIjyZEmtD2s6kDQHoOzWRoZXap+GY6q/ueEiFlIryTiAcnLxMsoAA==",
+  "mtime": 1797188035428.9695
+ },
  "chanel-cc-runner-verde-oliva-plomo-vino": {
   "w": 1024,
   "h": 1024,
@@ -85,6 +134,32 @@
   "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQABAAA4BaJYwCdAD2Ozl8qu14AP7uxyIjyZD8W4cbXpSUgi8D75HBrLhBq2T6yET5HPEA5OXiZZQA",
   "mtime": 1797134985744.057
  },
+ "gucci-re-web-azul-marfil": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJYwCdAD2O7mL9XAA/u7HIiPJkOVURYm6VR55TBv75M6rYvnykZRBLI7y4psiJRhxNHroAAA=",
+  "mtime": 1797188035433.162
+ },
+ "gucci-re-web-rojo-burdeos": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAQCdASoQABAAA4BaJYwCdAD0bMnz10AA/u7HIiPGIHW33XUzj1XVAfvP7zPFocO6KJ+AAAA=",
+  "mtime": 1797188035433.96
+ },
  "gucci-rhyton-arena-rojo-verde": {
   "w": 1024,
   "h": 1024,
@@ -94,8 +169,32 @@
    1024
   ],
   "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQABAAA4BaJYwCdAD2OznWToTAAP7sKaH1MhCPFUck/rY4uAxPRW2e+o3TkD5OtxQ9EAAA",
+  "mtime": 1797188035428.2158
+ },
+ "gucci-rhyton-arena-vino-turquesa": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAwAgCdASoQABAAA4BaJYwCdAD0f232heRmAAD+7sciI8ZGkJ2OM1FfFI38l11EjsxLNp/IbM5/2Pa4AAA=",
-  "mtime": 1797134985747.255
+  "mtime": 1797188035442.0205
+ },
+ "gucci-rhyton-azul-marino-rosa": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQABAAA4BaJYwCdAD0bSm0AAD+7sciI8YgfBq2nNo94VE/OCWV7KG9MhglSrelEAHC28nLxMsoAA==",
+  "mtime": 1797188035443.0232
  },
  "gucci-rhyton-blanco": {
   "w": 2000,
@@ -159,6 +258,42 @@
   "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQABAAA4BaJYwCdAD2Ovzr4QXAAP7uqRDXx/kt9OBbEbf9wLU5ohQqA11Kd9cnLxMsoAAA",
   "mtime": 1797134985751.255
  },
+ "gucci-tenis-plataforma-gg-canvas-beige-ebano": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJQBOgB6P3zcxJ0AA/u7HIiPGIHwObjWdLEGgbUAJmvDUwbMQtKTc2pimu8aKVB5YBM+QAAA=",
+  "mtime": 1797188035444.5483
+ },
+ "gucci-tenis-plataforma-gg-supreme-azul-marino-gris": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQABAAA4BaJYwCdAD2O++GczyAAP7uqRDXx/jaTFFSkhh2YWGH1VGoZajhgvwxxdhmjto3EyHsAA==",
+  "mtime": 1797188035530.4302
+ },
+ "gucci-tenis-retro-gg-con-web-celeste-azul-rojo": {
+  "w": 1254,
+  "h": 1254,
+  "anchos": [
+   480,
+   960,
+   1254
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQABAAA4BaJQBOgB6Qg5APloAA/uwpofVOtZfT2qPTDroWtFLIa9DS4TnP4q6gT5BcEYDikojWQi5/2AWAAA==",
+  "mtime": 1797188035445.5513
+ },
  "louis-vuitton-pool-pillow-comfort-ebano-dorado": {
   "w": 1024,
   "h": 1024,
@@ -170,6 +305,18 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OyZ3VpWAAP7uqRDXx/ktujlNkFCiMNWCK2jcTIz4AAAA",
   "mtime": 1797134985751.255
+ },
+ "louis-vuitton-skate-azul": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQABAAA4BaJYwCdAD0jF0LtLksAAD+7sciI8YgfBrTux0rqPK+NyIte6DStXbzauzzfLYTUmQ9gAAA",
+  "mtime": 1797188035439.1697
  },
  "louis-vuitton-skate-beige-blanco": {
   "w": 2000,
@@ -183,6 +330,31 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJQBOgB7Hin7zDoAA/u7HIiPJkS1Ge9p/e3XGieufWORp8gcgEKAiWQ+tNQNYFznIbIi8M2RnwAAA",
   "mtime": 1797134985751.255
+ },
+ "louis-vuitton-tenis-monogram-blanco-cafe": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQABAAA4BaJYwCdAD0fvpmNIgA/u7HIiPGIH/n29fvhBAlVGOSgUTHb5DGVEORxYOJ0uXUTCuIWjcTIewAAA==",
+  "mtime": 1797188035446.684
+ },
+ "louis-vuitton-trainer-azul-blanco": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQABAAA4BaJYwCdAD2Ozq36CzC+AD+7Cmh9VKV6mljnzYxP8+0h9b+vp2K0UQq/ydxWTvAZiyHsAAA",
+  "mtime": 1797188035438.067
  },
  "louis-vuitton-trainer-blanco-negro": {
   "w": 1024,
@@ -220,6 +392,94 @@
   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJYwCdAD0iawx3RAA/u7HIiPGIIIYJfFd9hm4W5OErmukck4cNAl+DVhbLQWuZIuf9gFgAAA=",
   "mtime": 1797134985751.255
  },
+ "louis-vuitton-trainer-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(56,40,24)",
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQABAAA4BaJYwCdAD2PMQk4RhQAP7uxyIjyZEmtD3PIzZ89t2rG771HvFBLvm8ABEw9yTWZVdWo4G2Kw8nLxMsoAA=",
+  "mtime": 1797188035447.893
+ },
+ "louis-vuitton-trainer-negro-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQABAAA4BaJYwCdAD2PO3gDQpDAAD+7AfwR5MjM8VgahE3LStgliYpnr0aEatisDDmPrIRc/7ALAAA",
+  "mtime": 1797188035437.1997
+ },
+ "louis-vuitton-trainer-negro": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAgCdASoQABAAA4BaJYwCdAD2PIyUNtIgAP7uxyIjyaf6I7ZjFyFPWuASrOqQM8k8XJy8TLKAAA==",
+  "mtime": 1797188035436.1184
+ },
+ "off-white-out-of-office-blanco-negro": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQABAAA4BaJYwCdAD0hKPowF8gAP7uxyIjxiB40bfxkjKKkRi+0VY4bvZnSTguNCGQDk5eJllAAA==",
+  "mtime": 1797188035432.1108
+ },
+ "off-white-out-of-office-negro-blanco-charol": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQABAAA4BaJYwCdAD2O21wvigAAP7uxyIjyZEwiRGYa05IZtMRjHGJH7VaXdfPKIUd39TsHxycvEyygAA=",
+  "mtime": 1797188035432.761
+ },
+ "off-white-out-of-office-negro-blanco": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQABAAA4BaJYwCdAD2PPox0yAAAP7uxyIjyZEw9xHNw/+NLRx0DBsOPBPeIfXPfT+2hSlNo3EyHsAA",
+  "mtime": 1797188035431.7488
+ },
+ "prada-bota-plataforma-con-hebilla-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQABAAA4BaJYwCdAD2NwvX1oMIAP7sKaH1UpbUNX+PYNlJqCVM7tmhTcxPjRxuJY9D4VCTT0cGpUfNjsI+uTl4mWUAAA==",
+  "mtime": 1797188035527.205
+ },
  "prada-sandalia-plataforma-de-tiras-negro": {
   "w": 1024,
   "h": 1024,
@@ -243,5 +503,17 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OwOa+IGAAP7uxyIjyZEwIuLty808Fcg8UDpSLn/YBYAA",
   "mtime": 1797134985755.255
+ },
+ "valentino-tenis-con-taches-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJYwCdAD0dAquUcgA/u7HIiPGIHwa0IrgMqCA2rirn1HweFxli2RNWYHfJP7XX5JaqUWZIuf9gFgA",
+  "mtime": 1797188035449.727
  }
 }

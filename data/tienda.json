@@ -63,6 +63,17 @@
       "M",
       "L",
       "XL"
+    ],
+    "zapatos": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ]
   },
   "categorias": [
@@ -75,6 +86,12 @@
       "id": "sneakers",
       "nombre": "Sneakers",
       "descripcion": "Nuevas referencias muy pronto",
+      "mostrarSiempre": true
+    },
+    {
+      "id": "zapatos",
+      "nombre": "Zapatos",
+      "descripcion": "Botas y zapatos de diseño",
       "mostrarSiempre": true
     },
     {
@@ -116,5 +133,15 @@
       "texto": "Cada modelo es elegido y presentado con el estándar de IBARRA STORE."
     }
   ],
-  "sobreNosotros": "En IBARRA STORE creemos que el calzado dice mucho de quien lo usa. Seleccionamos cada referencia pensando en diseño, comodidad y presencia, y te acompañamos personalmente en cada pedido para que compres con total confianza."
+  "sobreNosotros": "En IBARRA STORE creemos que el calzado dice mucho de quien lo usa. Seleccionamos cada referencia pensando en diseño, comodidad y presencia, y te acompañamos personalmente en cada pedido para que compres con total confianza.",
+  "generos": [
+    {
+      "id": "dama",
+      "nombre": "Dama"
+    },
+    {
+      "id": "hombre",
+      "nombre": "Hombre"
+    }
+  ]
 }

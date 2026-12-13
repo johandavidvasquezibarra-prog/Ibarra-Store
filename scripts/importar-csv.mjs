@@ -1,5 +1,5 @@
 // Actualiza data/productos.json con los cambios hechos en catalogo-revision.csv (Excel / Google Sheets).
-// Solo modifica: referencia, nombre, marca, color, categoria, precio, precioAnterior, tallas, disponibilidad,
+// Solo modifica: referencia, nombre, marca, color, categoria, genero, precio, precioAnterior, tallas, disponibilidad,
 // destacado, publicado, imagenes y estado. Uso: npm run csv:importar [archivo.csv]
 import fs from "node:fs";
 import path from "node:path";
@@ -47,7 +47,7 @@ for (const f of filas) {
   const p = porId.get(g("id"));
   if (!p) { console.warn("AVISO: id no encontrado, fila ignorada:", g("id")); continue; }
   const antes = JSON.stringify(p);
-  for (const k of ["referencia", "nombre", "marca", "color", "categoria", "disponibilidad"]) if (g(k)) p[k] = g(k);
+  for (const k of ["referencia", "nombre", "marca", "color", "categoria", "genero", "disponibilidad"]) if (g(k)) p[k] = g(k);
   if (g("precio") !== undefined) p.precio = num(g("precio"));
   if (g("precioAnterior") !== undefined) p.precioAnterior = num(g("precioAnterior"));
   if (g("tallas") !== undefined) p.tallas = g("tallas").split(/[\s,;]+/).filter(Boolean);

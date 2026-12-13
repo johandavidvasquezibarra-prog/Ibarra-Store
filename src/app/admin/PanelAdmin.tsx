@@ -11,7 +11,7 @@ import { categorias, coincideBusqueda, formatoPrecio, metaImagen, todosLosProduc
 const CLAVE = "ibarra-admin-borrador-v1";
 type Filtro = "todos" | "pendientes" | "sin-precio" | "baja-media" | "sin-imagen";
 
-const columnasCsv = ["id", "referencia", "nombre", "marca", "color", "categoria", "precio", "precioAnterior", "tallas", "disponibilidad", "destacado", "publicado", "imagenes", "confianza", "estado", "fuente", "nombreCatalogoOriginal", "notas"];
+const columnasCsv = ["id", "referencia", "nombre", "marca", "color", "categoria", "genero", "precio", "precioAnterior", "tallas", "disponibilidad", "destacado", "publicado", "imagenes", "confianza", "estado", "fuente", "nombreCatalogoOriginal", "notas"];
 
 function aCsv(lista: Producto[]) {
   const esc = (v: unknown) => {
@@ -19,7 +19,7 @@ function aCsv(lista: Producto[]) {
     return /[",;\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
   const filas = lista.map((p) =>
-    [p.id, p.referencia, p.nombre, p.marca, p.color, p.categoria, p.precio ?? "", p.precioAnterior ?? "", p.tallas.join(" "), p.disponibilidad, p.destacado ? "si" : "no", p.publicado ? "si" : "no", p.imagenes.join(" "), p.identificacion.confianza, p.identificacion.estado, p.identificacion.fuente ?? "", p.identificacion.nombreCatalogoOriginal ?? "", p.identificacion.notas]
+    [p.id, p.referencia, p.nombre, p.marca, p.color, p.categoria, p.genero, p.precio ?? "", p.precioAnterior ?? "", p.tallas.join(" "), p.disponibilidad, p.destacado ? "si" : "no", p.publicado ? "si" : "no", p.imagenes.join(" "), p.identificacion.confianza, p.identificacion.estado, p.identificacion.fuente ?? "", p.identificacion.nombreCatalogoOriginal ?? "", p.identificacion.notas]
       .map(esc)
       .join(","),
   );
@@ -186,6 +186,14 @@ export function PanelAdmin() {
                         {categorias.map((c) => (
                           <option key={c.id} value={c.id}>{c.nombre}</option>
                         ))}
+                      </select>
+                    </label>
+                    <label className="text-xs text-crema-muted">
+                      Para
+                      <select className={campo} value={p.genero} onChange={(e) => cambiar(p.id, { genero: e.target.value as Producto["genero"] })}>
+                        <option value="dama">Dama</option>
+                        <option value="hombre">Hombre</option>
+                        <option value="unisex">Unisex</option>
                       </select>
                     </label>
                     <label className="text-xs text-crema-muted">

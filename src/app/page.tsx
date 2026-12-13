@@ -2,7 +2,7 @@ import Link from "next/link";
 import { IconoChat, IconoEscudo, IconoEstrella, IconoFlecha, IconoRayo, IconoRegla, IconoWhatsApp } from "@/components/iconos";
 import { ImagenProducto } from "@/components/ImagenProducto";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
-import { categoriasConProductos, productos, tienda } from "@/lib/catalogo";
+import { categoriasConProductos, esDeGenero, generos, getProductoPorId, productos, tienda } from "@/lib/catalogo";
 import { enlaceWhatsApp } from "@/lib/whatsapp";
 
 const ICONOS_BENEFICIOS = [IconoChat, IconoRayo, IconoRegla, IconoEstrella];
@@ -61,17 +61,43 @@ export default function Inicio() {
         </div>
       </section>
 
+      {/* DAMA / HOMBRE */}
+      <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
+        <Encabezado titulo="Compra por" subtitulo="Para ella y para él" />
+        <div className="grid grid-cols-2 gap-3 sm:gap-5">
+          {generos.map((g) => {
+            const lista = productos.filter((p) => esDeGenero(p, g.id));
+            const portada = getProductoPorId(g.id === "dama" ? "IBS-010" : "IBS-035") ?? lista[0];
+            return (
+              <Link key={g.id} href={`/catalogo/?genero=${g.id}`} className="group relative overflow-hidden rounded-2xl border border-white/5">
+                {portada && <ImagenProducto archivo={portada.imagenes[0]} alt={g.nombre} sizes="(min-width: 1280px) 640px, 50vw" className="transition duration-700 group-hover:scale-105" />}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-1 p-4 sm:flex-row sm:items-end sm:justify-between sm:p-7">
+                  <div>
+                    <h3 className="font-display text-2xl tracking-wider text-crema sm:text-4xl">{g.nombre}</h3>
+                    <p className="text-[11px] text-crema/75 sm:text-sm">{lista.length} referencias</p>
+                  </div>
+                  <span className="mt-1 inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-oro-300 sm:text-[13px]">
+                    Ver todo <IconoFlecha className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
+                  </span>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
       {/* CATEGORIAS */}
       <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
         <Encabezado titulo="Categorías" subtitulo="Encuentra tu estilo" />
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
           {categoriasConProductos.map((c) => {
             const lista = productos.filter((p) => p.categoria === c.id);
             const portada = lista.find((p) => p.destacado) ?? lista[0];
             return (
               <Link key={c.id} href={`/catalogo/?categoria=${c.id}`} className="group relative overflow-hidden rounded-xl border border-white/5">
                 {portada ? (
-                  <ImagenProducto archivo={portada.imagenes[0]} alt={c.nombre} sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw" className="transition duration-500 group-hover:scale-105" />
+                  <ImagenProducto archivo={portada.imagenes[0]} alt={c.nombre} sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw" className="transition duration-500 group-hover:scale-105" />
                 ) : (
                   <div className="flex aspect-square w-full items-center justify-center bg-[radial-gradient(ellipse_at_top,#3a2a1d_0%,#140d08_75%)]">
                     <span className="rounded-full border border-oro-400/40 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.25em] text-oro-300 sm:text-[11px]">Próximamente</span>

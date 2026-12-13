@@ -32,6 +32,8 @@ export function Encabezado() {
   const enlaces = [
     { href: "/", texto: "Inicio" },
     { href: "/catalogo/", texto: "Catálogo" },
+    { href: "/catalogo/?genero=dama", texto: "Dama" },
+    { href: "/catalogo/?genero=hombre", texto: "Hombre" },
     ...categoriasConProductos.map((c) => ({ href: `/catalogo/?categoria=${c.id}`, texto: c.nombre })),
   ];
 
@@ -45,17 +47,17 @@ export function Encabezado() {
         <button
           type="button"
           onClick={() => setAbierto(true)}
-          className="-ml-2 rounded-full p-2 text-crema lg:hidden"
+          className="-ml-2 rounded-full p-2 text-crema xl:hidden"
           aria-label="Abrir menú"
         >
           <IconoMenu className="h-6 w-6" />
         </button>
 
-        <div className={`transition-opacity duration-300 lg:flex-1 ${transparente ? "pointer-events-none opacity-0" : "opacity-100"}`}>
+        <div className={`transition-opacity duration-300 xl:flex-1 ${transparente ? "pointer-events-none opacity-0" : "opacity-100"}`}>
           <Logo tamano="md" />
         </div>
 
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Principal">
+        <nav className="hidden items-center gap-6 xl:flex 2xl:gap-7" aria-label="Principal">
           {enlaces.map((e) => (
             <Link key={e.href} href={e.href} className="text-[13px] font-medium uppercase tracking-[0.16em] text-crema/80 transition hover:text-oro-300">
               {e.texto}
@@ -63,7 +65,7 @@ export function Encabezado() {
           ))}
         </nav>
 
-        <div className="flex items-center justify-end gap-1 lg:flex-1">
+        <div className="flex items-center justify-end gap-1 xl:flex-1">
           <Link href="/catalogo/?buscar=1" className="hidden rounded-full p-2.5 text-crema/90 transition hover:text-oro-300 sm:block" aria-label="Buscar">
             <IconoBuscar className="h-5 w-5" />
           </Link>
@@ -79,7 +81,7 @@ export function Encabezado() {
       </div>
 
       {abierto && (
-        <div className="fixed inset-0 z-50 lg:hidden" role="dialog" aria-modal="true" aria-label="Menú">
+        <div className="fixed inset-0 z-50 xl:hidden" role="dialog" aria-modal="true" aria-label="Menú">
           <div className="absolute inset-0 bg-black/70" onClick={() => setAbierto(false)} />
           <div className="absolute inset-y-0 left-0 flex w-[82%] max-w-sm animate-aparecer flex-col bg-cafe-900 shadow-2xl">
             <div className="flex h-16 items-center justify-between border-b border-white/5 px-4">

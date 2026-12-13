@@ -7,6 +7,7 @@ import imagenesJson from "@/generated/imagenes.json";
 export type Disponibilidad = "disponible" | "agotado" | "consultar";
 export type Confianza = "alta" | "media" | "baja";
 export type EstadoRevision = "aprobado" | "pendiente";
+export type Genero = "dama" | "hombre" | "unisex";
 
 export interface Identificacion {
   confianza: Confianza;
@@ -28,6 +29,8 @@ export interface Producto {
   nombre: string;
   color: string;
   categoria: string;
+  /** Para quien es: dama, hombre o unisex (unisex aparece en ambos filtros). */
+  genero: Genero;
   /** Precio en pesos colombianos (sin puntos). null = pendiente / por confirmar. */
   precio: number | null;
   /** Precio antes de descuento (opcional). */
@@ -69,6 +72,17 @@ export const categoriasConProductos = categorias.filter((c) => c.mostrarSiempre 
 
 export function categoriaVacia(id: string) {
   return !productos.some((p) => p.categoria === id);
+}
+
+export const generos = tienda.generos as { id: "dama" | "hombre"; nombre: string }[];
+
+/** true si el producto sirve para el genero pedido ("" = todos). Unisex sale en dama y en hombre. */
+export function esDeGenero(p: Producto, genero: string) {
+  return !genero || p.genero === genero || p.genero === "unisex";
+}
+
+export function nombreGenero(g: Genero) {
+  return g === "dama" ? "Dama" : g === "hombre" ? "Hombre" : "Unisex";
 }
 
 export function getProducto(slug: string) {
@@ -135,6 +149,6 @@ export function normalizar(t: string) {
 export function coincideBusqueda(p: Producto, q: string) {
   const n = normalizar(q);
   if (!n) return true;
-  const texto = normalizar([p.referencia, p.id, p.marca, p.nombre, p.color, nombreCategoria(p.categoria)].join(" "));
+  const texto = normalizar([p.referencia, p.id, p.marca, p.nombre, p.color, nombreCategoria(p.categoria), nombreGenero(p.genero)].join(" "));
   return n.split(/\s+/).every((t) => texto.includes(t));
 }

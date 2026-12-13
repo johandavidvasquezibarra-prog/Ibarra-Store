@@ -14,6 +14,7 @@ for (const p of productos) {
   const n = p.id || "(sin id)";
   for (const k of ["id", "referencia", "slug", "nombre", "categoria"]) if (!p[k]) errores.push(`${n}: falta "${k}"`);
   if (p.slug && !/^[a-z0-9-]+$/.test(p.slug)) errores.push(`${n}: slug invalido "${p.slug}" (solo minusculas, numeros y guiones)`);
+  if (!["dama", "hombre", "unisex"].includes(p.genero)) errores.push(`${n}: genero debe ser dama, hombre o unisex`);
   if (p.categoria && !cats.has(p.categoria)) errores.push(`${n}: categoria "${p.categoria}" no existe en data/tienda.json`);
   if (p.precio !== null && !(Number.isInteger(p.precio) && p.precio > 0)) errores.push(`${n}: precio debe ser un numero entero sin puntos (ej. 189000) o null`);
   if (!["disponible", "agotado", "consultar"].includes(p.disponibilidad)) errores.push(`${n}: disponibilidad invalida "${p.disponibilidad}"`);

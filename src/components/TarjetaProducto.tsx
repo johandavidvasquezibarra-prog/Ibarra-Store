@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { nombreCategoria, type Producto } from "@/lib/catalogo";
+import { nombreCategoria, nombreGenero, type Producto } from "@/lib/catalogo";
 import { ImagenProducto } from "./ImagenProducto";
 import { Precio } from "./Precio";
 
@@ -17,7 +17,7 @@ export function TarjetaProducto({ p, prioridad = false, sizes }: { p: Producto; 
       </div>
       <div className="space-y-1 p-3 sm:p-4">
         <p className="text-[10px] uppercase tracking-[0.18em] text-oro-400/90">
-          {p.marca} · {nombreCategoria(p.categoria)}
+          {p.marca} · {nombreCategoria(p.categoria)} · {nombreGenero(p.genero)}
         </p>
         <h3 className="line-clamp-1 text-[14px] font-semibold text-crema sm:text-[15px]">{p.nombre}</h3>
         <p className="line-clamp-1 text-xs text-crema-muted">{p.color}</p>

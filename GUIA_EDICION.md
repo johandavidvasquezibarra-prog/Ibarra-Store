@@ -12,6 +12,7 @@ Busca la referencia (Ctrl+F → `IBS-017`) y cambia solo los valores:
   "nombre": "Louis Vuitton Trainer",
   "color": "Blanco / Verde",
   "categoria": "tenis",
+  "genero": "hombre",
   "precio": 189000,            ← precio en pesos, SIN puntos ni $. null = "Precio por confirmar"
   "precioAnterior": null,      ← opcional: precio tachado (ej. 250000)
   "tallas": ["38", "39", "40"],← vacío [] = tallas por defecto de la categoría
@@ -38,7 +39,7 @@ Los cambios del panel se guardan como borrador solo en tu navegador hasta que de
 
 ## Añadir un producto nuevo
 1. Copia la imagen final con marca en `imagenes/productos/` (nombre en minúsculas con guiones, ej. `nike-dunk-negro.jpg`).
-2. Duplica un bloque en `data/productos.json` y cambia `id` (ej. `IBS-042`), `referencia`, `slug` (único, ej. `nike-dunk-negro`), `nombre`, `color`, `categoria`, `imagenes`.
+2. Duplica un bloque en `data/productos.json` y cambia `id` (ej. `IBS-042`), `referencia`, `slug` (único, ej. `nike-dunk-negro`), `nombre`, `color`, `categoria`, `genero` (`dama`, `hombre` o `unisex`), `imagenes`.
 3. `npm run build` (local) o sube los cambios a GitHub.
 
 Las 19 referencias del catálogo original que todavía no tienen imagen final con marca ya están en el archivo con `"imagenes": []`: cuando tengas su imagen, cópiala en `imagenes/productos/` y escribe su nombre en `imagenes`. Se publican solas.

@@ -1,5 +1,89 @@
 [
   {
+    "id": "IBS-002",
+    "referencia": "IBS-002",
+    "slug": "louis-vuitton-trainer-negro-blanco",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Trainer",
+    "color": "Negro / Blanco",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-trainer-negro-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9386.png#1",
+      "nombreCatalogoOriginal": "Louis Vuitton Trainer negro blanco",
+      "imagenFinalOriginal": "hombre/75.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
+    "id": "IBS-003",
+    "referencia": "IBS-003",
+    "slug": "off-white-out-of-office-negro-blanco-charol",
+    "marca": "Off-White",
+    "nombre": "Off-White Out of Office",
+    "color": "Negro / Blanco charol",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "off-white-out-of-office-negro-blanco-charol.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#0",
+      "nombreCatalogoOriginal": "Off-White Out of Office negro blanco charol",
+      "imagenFinalOriginal": "hombre/77.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
+    "id": "IBS-004",
+    "referencia": "IBS-004",
+    "slug": "chanel-cc-runner-plata-blanco",
+    "marca": "Chanel",
+    "nombre": "Chanel CC Runner",
+    "color": "Plata / Blanco",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "chanel-cc-runner-plata-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#1",
+      "nombreCatalogoOriginal": "Chanel CC Runner plata blanco",
+      "imagenFinalOriginal": "dama/46.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-005",
     "referencia": "IBS-005",
     "slug": "balenciaga-track-negro-blanco",
@@ -7,6 +91,7 @@
     "nombre": "Balenciaga Track",
     "color": "Negro / Blanco",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -27,6 +112,34 @@
     }
   },
   {
+    "id": "IBS-007",
+    "referencia": "IBS-007",
+    "slug": "gucci-re-web-azul-marfil",
+    "marca": "Gucci",
+    "nombre": "Gucci Re-Web",
+    "color": "Azul / Marfil",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-re-web-azul-marfil.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#0",
+      "nombreCatalogoOriginal": "Gucci Re-Web azul marfil",
+      "imagenFinalOriginal": "hombre/69.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-008",
     "referencia": "IBS-008",
     "slug": "gucci-sandalias-gg-supreme-canvas-beige-ebano",
@@ -34,6 +147,7 @@
     "nombre": "Gucci Sandalias GG Supreme Canvas",
     "color": "Beige / Ébano",
     "categoria": "sandalias",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -54,6 +168,63 @@
     }
   },
   {
+    "id": "IBS-009",
+    "referencia": "IBS-009",
+    "slug": "gucci-re-web-rojo-burdeos",
+    "marca": "Gucci",
+    "nombre": "Gucci Re-Web",
+    "color": "Rojo / Burdeos",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-re-web-rojo-burdeos.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#2",
+      "nombreCatalogoOriginal": "Gucci Re-Web rojo burdeos",
+      "imagenFinalOriginal": "hombre/73.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
+    "id": "IBS-010",
+    "referencia": "IBS-010",
+    "slug": "balenciaga-track-rosa",
+    "marca": "Balenciaga",
+    "nombre": "Balenciaga Track",
+    "color": "Rosa",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "balenciaga-track-rosa.jpg",
+      "balenciaga-track-rosa-2.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#3",
+      "nombreCatalogoOriginal": "Balenciaga Track rosa",
+      "imagenFinalOriginal": "dama/50.jpg dama/52.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-011",
     "referencia": "IBS-011",
     "slug": "gucci-rhyton-blanco",
@@ -61,6 +232,7 @@
     "nombre": "Gucci Rhyton",
     "color": "Blanco",
     "categoria": "tenis",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -88,6 +260,7 @@
     "nombre": "Louis Vuitton Pool Pillow Comfort",
     "color": "Ébano / Dorado",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -115,6 +288,7 @@
     "nombre": "Saint Laurent Tacón Cassandra",
     "color": "Negro",
     "categoria": "tacones",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -142,6 +316,7 @@
     "nombre": "Louis Vuitton Trainer",
     "color": "Blanco / Verde",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -169,6 +344,7 @@
     "nombre": "Gucci Rhyton",
     "color": "Arena / Rojo / Verde",
     "categoria": "tenis",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -184,8 +360,36 @@
       "estado": "pendiente",
       "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9382.png#3",
       "nombreCatalogoOriginal": "Gucci Rhyton arena rojo verde",
-      "imagenFinalOriginal": "producto_12.jpg",
-      "notas": "Candidatos automaticos por color: IBS-026 (0.091), IBS-013 (0.1485), IBS-022 (0.1659)."
+      "imagenFinalOriginal": "dama/47.jpg",
+      "notas": "Corregido: la imagen de cuello verde coincide con la referencia original (antes estaba la de cuello turquesa, ahora IBS-043)."
+    }
+  },
+  {
+    "id": "IBS-019",
+    "referencia": "IBS-019",
+    "slug": "louis-vuitton-skate-azul",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Skate",
+    "color": "Azul",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-skate-azul.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9381.png#0",
+      "nombreCatalogoOriginal": "Louis Vuitton Skate azul",
+      "imagenFinalOriginal": "hombre/74.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
     }
   },
   {
@@ -196,6 +400,7 @@
     "nombre": "Louis Vuitton Trainer",
     "color": "Blanco / Rojo",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -223,6 +428,7 @@
     "nombre": "Gucci Sandalias Maxi GG Canvas",
     "color": "Beige / Azul marino",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -250,6 +456,7 @@
     "nombre": "Balenciaga Track",
     "color": "Blanco / Naranja / Gris",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -277,6 +484,7 @@
     "nombre": "Balenciaga Track",
     "color": "Blanco",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -304,6 +512,7 @@
     "nombre": "Gucci Sandalias Double G",
     "color": "Arena / Ébano",
     "categoria": "sandalias",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -331,6 +540,7 @@
     "nombre": "Louis Vuitton Trainer",
     "color": "Blanco / Negro",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -351,6 +561,34 @@
     }
   },
   {
+    "id": "IBS-031",
+    "referencia": "IBS-031",
+    "slug": "louis-vuitton-trainer-azul-blanco",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Trainer",
+    "color": "Azul / Blanco",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-trainer-azul-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9378.png#0",
+      "nombreCatalogoOriginal": "Louis Vuitton Trainer azul blanco",
+      "imagenFinalOriginal": "hombre/76.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-032",
     "referencia": "IBS-032",
     "slug": "gucci-re-web-azul-beige",
@@ -358,6 +596,7 @@
     "nombre": "Gucci Re-Web",
     "color": "Azul / Beige",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -385,6 +624,7 @@
     "nombre": "Gucci Slide GG Supreme Angry Cat",
     "color": "Beige / Ébano",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -405,6 +645,62 @@
     }
   },
   {
+    "id": "IBS-035",
+    "referencia": "IBS-035",
+    "slug": "off-white-out-of-office-negro-blanco",
+    "marca": "Off-White",
+    "nombre": "Off-White Out of Office",
+    "color": "Negro / Blanco",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "off-white-out-of-office-negro-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#0",
+      "nombreCatalogoOriginal": "Off-White Out of Office negro blanco",
+      "imagenFinalOriginal": "hombre/68.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
+    "id": "IBS-036",
+    "referencia": "IBS-036",
+    "slug": "louis-vuitton-trainer-negro",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Trainer",
+    "color": "Negro",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-trainer-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#1",
+      "nombreCatalogoOriginal": "Louis Vuitton Trainer negro",
+      "imagenFinalOriginal": "hombre/71.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-037",
     "referencia": "IBS-037",
     "slug": "louis-vuitton-skate-beige-blanco",
@@ -412,6 +708,7 @@
     "nombre": "Louis Vuitton Skate",
     "color": "Beige / Blanco",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -432,6 +729,34 @@
     }
   },
   {
+    "id": "IBS-038",
+    "referencia": "IBS-038",
+    "slug": "off-white-out-of-office-blanco-negro",
+    "marca": "Off-White",
+    "nombre": "Off-White Out of Office",
+    "color": "Blanco / Negro",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "off-white-out-of-office-blanco-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#3",
+      "nombreCatalogoOriginal": "Off-White Out of Office blanco negro",
+      "imagenFinalOriginal": "hombre/70.jpg",
+      "notas": "Coincide con la referencia del catalogo original."
+    }
+  },
+  {
     "id": "IBS-039",
     "referencia": "IBS-039",
     "slug": "dior-sandalia-de-velcro-marfil",
@@ -439,6 +764,7 @@
     "nombre": "Dior Sandalia de Velcro",
     "color": "Marfil",
     "categoria": "sandalias",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -466,6 +792,7 @@
     "nombre": "Prada Sandalia Plataforma de Tiras",
     "color": "Negro",
     "categoria": "sandalias",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -493,6 +820,7 @@
     "nombre": "Chanel Sandalia Acolchada de Velcro",
     "color": "Negro",
     "categoria": "sandalias",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -520,6 +848,7 @@
     "nombre": "Chanel CC Runner",
     "color": "Verde oliva / Plomo / Vino",
     "categoria": "tenis",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -540,6 +869,286 @@
     }
   },
   {
+    "id": "IBS-043",
+    "referencia": "IBS-043",
+    "slug": "gucci-rhyton-arena-vino-turquesa",
+    "marca": "Gucci",
+    "nombre": "Gucci Rhyton",
+    "color": "Arena / Vino / Turquesa",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-rhyton-arena-vino-turquesa.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/44.jpg",
+      "notas": "Variante del Rhyton GG con cuello turquesa; este color no aparece en el catalogo original. Confirmar referencia."
+    }
+  },
+  {
+    "id": "IBS-044",
+    "referencia": "IBS-044",
+    "slug": "gucci-rhyton-azul-marino-rosa",
+    "marca": "Gucci",
+    "nombre": "Gucci Rhyton",
+    "color": "Azul marino / Rosa",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-rhyton-azul-marino-rosa.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/55.jpg",
+      "notas": "Rhyton GG azul marino con detalles rosa; no aparece en el catalogo original. Confirmar referencia."
+    }
+  },
+  {
+    "id": "IBS-045",
+    "referencia": "IBS-045",
+    "slug": "gucci-tenis-plataforma-gg-canvas-beige-ebano",
+    "marca": "Gucci",
+    "nombre": "Gucci Tenis Plataforma GG Canvas",
+    "color": "Beige / Ébano",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-tenis-plataforma-gg-canvas-beige-ebano.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/51.jpg",
+      "notas": "Nombre descriptivo (posible \"Gucci Tennis 1977\" plataforma). Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-046",
+    "referencia": "IBS-046",
+    "slug": "gucci-tenis-retro-gg-con-web-celeste-azul-rojo",
+    "marca": "Gucci",
+    "nombre": "Gucci Tenis Retro GG con Web",
+    "color": "Celeste / Azul / Rojo",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-tenis-retro-gg-con-web-celeste-azul-rojo.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/57.jpg",
+      "notas": "Nombre descriptivo (posible \"Gucci Screener\"). Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-047",
+    "referencia": "IBS-047",
+    "slug": "louis-vuitton-tenis-monogram-blanco-cafe",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Tenis Monogram",
+    "color": "Blanco / Café",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-tenis-monogram-blanco-cafe.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/53.jpg",
+      "notas": "Nombre descriptivo (posible \"LV Run Away\"). Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-048",
+    "referencia": "IBS-048",
+    "slug": "louis-vuitton-trainer-blanco",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Trainer",
+    "color": "Blanco",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-trainer-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/56.jpg",
+      "notas": "LV Trainer blanco total; este color no aparece en el catalogo original. Confirmar referencia."
+    }
+  },
+  {
+    "id": "IBS-049",
+    "referencia": "IBS-049",
+    "slug": "celine-tenis-plataforma-blanco",
+    "marca": "Celine",
+    "nombre": "Celine Tenis Plataforma",
+    "color": "Blanco",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "celine-tenis-plataforma-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/48.jpg",
+      "notas": "Nombre descriptivo. Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-050",
+    "referencia": "IBS-050",
+    "slug": "valentino-tenis-con-taches-blanco",
+    "marca": "Valentino",
+    "nombre": "Valentino Tenis con Taches",
+    "color": "Blanco",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "valentino-tenis-con-taches-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/54.jpg",
+      "notas": "Nombre descriptivo (posible \"Rockstud Untitled\"). Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-051",
+    "referencia": "IBS-051",
+    "slug": "prada-bota-plataforma-con-hebilla-blanco",
+    "marca": "Prada",
+    "nombre": "Prada Bota Plataforma con Hebilla",
+    "color": "Blanco",
+    "categoria": "zapatos",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "prada-bota-plataforma-con-hebilla-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "dama/49.jpg",
+      "notas": "Nombre descriptivo (posible \"Prada Monolith\"). Confirmar nombre comercial y referencia."
+    }
+  },
+  {
+    "id": "IBS-052",
+    "referencia": "IBS-052",
+    "slug": "gucci-tenis-plataforma-gg-supreme-azul-marino-gris",
+    "marca": "Gucci",
+    "nombre": "Gucci Tenis Plataforma GG Supreme",
+    "color": "Azul marino / Gris",
+    "categoria": "tenis",
+    "genero": "hombre",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-tenis-plataforma-gg-supreme-azul-marino-gris.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "hombre/72.jpg",
+      "notas": "Nombre descriptivo. Confirmar nombre comercial y referencia."
+    }
+  },
+  {
     "id": "IBS-001",
     "referencia": "IBS-001",
     "slug": "gucci-sandalia-plataforma-angelina-negro-blanco",
@@ -547,6 +1156,7 @@
     "nombre": "Gucci Sandalia Plataforma Angelina",
     "color": "Negro / Blanco",
     "categoria": "sandalias",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -565,81 +1175,6 @@
     }
   },
   {
-    "id": "IBS-002",
-    "referencia": "IBS-002",
-    "slug": "louis-vuitton-trainer-negro-blanco",
-    "marca": "Louis Vuitton",
-    "nombre": "Louis Vuitton Trainer",
-    "color": "Negro / Blanco",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9386.png#1",
-      "nombreCatalogoOriginal": "Louis Vuitton Trainer negro blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-003",
-    "referencia": "IBS-003",
-    "slug": "off-white-out-of-office-negro-blanco-charol",
-    "marca": "Off-White",
-    "nombre": "Off-White Out of Office",
-    "color": "Negro / Blanco charol",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#0",
-      "nombreCatalogoOriginal": "Off-White Out of Office negro blanco charol",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-004",
-    "referencia": "IBS-004",
-    "slug": "chanel-cc-runner-plata-blanco",
-    "marca": "Chanel",
-    "nombre": "Chanel CC Runner",
-    "color": "Plata / Blanco",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#1",
-      "nombreCatalogoOriginal": "Chanel CC Runner plata blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-006",
     "referencia": "IBS-006",
     "slug": "saint-laurent-tacon-opyum-negro",
@@ -647,6 +1182,7 @@
     "nombre": "Saint Laurent Tacón Opyum",
     "color": "Negro",
     "categoria": "tacones",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -665,81 +1201,6 @@
     }
   },
   {
-    "id": "IBS-007",
-    "referencia": "IBS-007",
-    "slug": "gucci-re-web-azul-marfil",
-    "marca": "Gucci",
-    "nombre": "Gucci Re-Web",
-    "color": "Azul / Marfil",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#0",
-      "nombreCatalogoOriginal": "Gucci Re-Web azul marfil",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-009",
-    "referencia": "IBS-009",
-    "slug": "gucci-re-web-rojo-burdeos",
-    "marca": "Gucci",
-    "nombre": "Gucci Re-Web",
-    "color": "Rojo / Burdeos",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#2",
-      "nombreCatalogoOriginal": "Gucci Re-Web rojo burdeos",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-010",
-    "referencia": "IBS-010",
-    "slug": "balenciaga-track-rosa",
-    "marca": "Balenciaga",
-    "nombre": "Balenciaga Track",
-    "color": "Rosa",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9384.png#3",
-      "nombreCatalogoOriginal": "Balenciaga Track rosa",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-012",
     "referencia": "IBS-012",
     "slug": "louis-vuitton-trainer-blanco-azul-marino",
@@ -747,6 +1208,7 @@
     "nombre": "Louis Vuitton Trainer",
     "color": "Blanco / Azul marino",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -772,6 +1234,7 @@
     "nombre": "Gucci Sandalias Maxi GG Canvas",
     "color": "Arena / Ébano",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -797,6 +1260,7 @@
     "nombre": "Louis Vuitton Skate",
     "color": "Negro black crystal",
     "categoria": "tenis",
+    "genero": "hombre",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -815,31 +1279,6 @@
     }
   },
   {
-    "id": "IBS-019",
-    "referencia": "IBS-019",
-    "slug": "louis-vuitton-skate-azul",
-    "marca": "Louis Vuitton",
-    "nombre": "Louis Vuitton Skate",
-    "color": "Azul",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9381.png#0",
-      "nombreCatalogoOriginal": "Louis Vuitton Skate azul",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-020",
     "referencia": "IBS-020",
     "slug": "louis-vuitton-mule-plano-lily-azul",
@@ -847,6 +1286,7 @@
     "nombre": "Louis Vuitton Mule plano Lily",
     "color": "Azul",
     "categoria": "chanclas",
+    "genero": "dama",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -872,6 +1312,7 @@
     "nombre": "Gucci Sandalias GG Slide",
     "color": "Arena / Ébano",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -897,6 +1338,7 @@
     "nombre": "Gucci Slide Web",
     "color": "Negro / Rojo / Verde",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -922,6 +1364,7 @@
     "nombre": "Gucci Sandalias GG",
     "color": "Arena / Ébano",
     "categoria": "sandalias",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -947,6 +1390,7 @@
     "nombre": "Gucci Slide Web",
     "color": "Blanco / Rojo / Verde",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -965,31 +1409,6 @@
     }
   },
   {
-    "id": "IBS-031",
-    "referencia": "IBS-031",
-    "slug": "louis-vuitton-trainer-azul-blanco",
-    "marca": "Louis Vuitton",
-    "nombre": "Louis Vuitton Trainer",
-    "color": "Azul / Blanco",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9378.png#0",
-      "nombreCatalogoOriginal": "Louis Vuitton Trainer azul blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-033",
     "referencia": "IBS-033",
     "slug": "louis-vuitton-pool-pillow-comfort-azul-blanco",
@@ -997,6 +1416,7 @@
     "nombre": "Louis Vuitton Pool Pillow Comfort",
     "color": "Azul / Blanco",
     "categoria": "chanclas",
+    "genero": "unisex",
     "precio": null,
     "precioAnterior": null,
     "tallas": [],
@@ -1010,81 +1430,6 @@
       "estado": "pendiente",
       "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9378.png#2",
       "nombreCatalogoOriginal": "Louis Vuitton Pool Pillow Comfort azul blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-035",
-    "referencia": "IBS-035",
-    "slug": "off-white-out-of-office-negro-blanco",
-    "marca": "Off-White",
-    "nombre": "Off-White Out of Office",
-    "color": "Negro / Blanco",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#0",
-      "nombreCatalogoOriginal": "Off-White Out of Office negro blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-036",
-    "referencia": "IBS-036",
-    "slug": "louis-vuitton-trainer-negro",
-    "marca": "Louis Vuitton",
-    "nombre": "Louis Vuitton Trainer",
-    "color": "Negro",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#1",
-      "nombreCatalogoOriginal": "Louis Vuitton Trainer negro",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-038",
-    "referencia": "IBS-038",
-    "slug": "off-white-out-of-office-blanco-negro",
-    "marca": "Off-White",
-    "nombre": "Off-White Out of Office",
-    "color": "Blanco / Negro",
-    "categoria": "tenis",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9377.png#3",
-      "nombreCatalogoOriginal": "Off-White Out of Office blanco negro",
       "imagenFinalOriginal": null,
       "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
     }
