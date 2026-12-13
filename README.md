@@ -8,7 +8,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS 4. Sitio 100 % estático: n
 - Catálogo: búsqueda por referencia, nombre, marca o color; filtros por categoría y marca; ordenar por precio o nombre; ocultar agotados; carga progresiva (24 en 24).
 - Ficha de producto: imagen ampliable, galería (si hay varias imágenes), referencia, precio, tallas, cantidad, disponibilidad, añadir al carrito, consultar por WhatsApp, productos relacionados.
 - Carrito guardado en el navegador: varias referencias y tallas, cambiar cantidades, eliminar, subtotales y total.
-- Finalizar pedido: resumen para confirmar → abre WhatsApp (573146040259) con el pedido completo ya escrito.
+- Finalizar pedido: resumen para confirmar → abre WhatsApp (573127827133) con el pedido completo ya escrito.
 - Mobile-first: barra inferior fija (Inicio, Catálogo, Buscar, Carrito, WhatsApp).
 - SEO: metadatos por página, Open Graph, datos estructurados de producto, `sitemap.xml`, `robots.txt`, URLs amigables (`/producto/louis-vuitton-trainer-blanco-verde/`).
 - Imágenes optimizadas automáticamente (WebP 480/960/1600 px, carga diferida y miniatura borrosa).
