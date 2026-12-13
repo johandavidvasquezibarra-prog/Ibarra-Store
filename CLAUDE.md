@@ -1,5 +1,10 @@
 # Instrucciones para Claude — IBARRA STORE
 
+## Propósito de este chat
+Este chat es exclusivamente para el catálogo/tienda web IBARRA STORE: optimizarlo, mejorarlo, cambiarlo,
+perfeccionarlo, agregar o quitar referencias, ajustar diseño, precios, tallas, publicación, etc.
+Todo lo que el dueño pida aquí se entiende en el contexto de esta tienda.
+
 ## Regla principal: mensajes que empiezan con "PAGINA"
 Cuando el dueño escriba **PAGINA** seguido de un cambio (ej. "PAGINA precio del IBS-017 a 189000",
 "PAGINA quita la sandalia Prada", "PAGINA cambia el eslogan por ..."), hazlo de inmediato y de principio a fin,
