@@ -121,6 +121,18 @@
   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQABAAA4BaJQBOgB6OmzzbNOIwAP7uxyIjxiB8DmR415oVvdeWXCK61eG4YEbLj396CUZ3ilV0cnW4oeiAAA==",
   "mtime": 1797134985744.057
  },
+ "gucci-mule-plataforma-gg-perforado-camel": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQABAAA4BaJQBOgB7HgDre5gAA/u6pENfH+S5qYYQQT/JoXBKSttgW2tXJHjQZfDwwMLSIQQm7AwAA",
+  "mtime": 1797190438585.174
+ },
  "gucci-re-web-azul-beige": {
   "w": 2000,
   "h": 2000,
@@ -221,6 +233,30 @@
   "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQABAAA4BaJQBOgB7HX5l7nYAA/uwpofUyEIra22Zz25BoIiW1O9zCj3ELR0T7B+AAAA==",
   "mtime": 1797134985747.255
  },
+ "gucci-sandalias-gg-arena-ebano": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAwAgCdASoQABAAA4BaJYwCdAD2OzfxjMRMwAD+7Cmh9TIQyfoyJV9Xo80BqMYhCEgGi9sG6OTl4mWUAAA=",
+  "mtime": 1797190438584.911
+ },
+ "gucci-sandalias-gg-slide-arena-ebano": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQABAAA4BaJQBOgB6Og6c+LJgA/u7HIiPGIIOCp1K/0uf42TtjbuqjJ9ccvMtFSCtKg+LlCbsDAAAA",
+  "mtime": 1797190438584.392
+ },
  "gucci-sandalias-gg-supreme-canvas-beige-ebano": {
   "w": 1024,
   "h": 1024,
@@ -232,6 +268,18 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQABAAA4BaJQBOgB7HbjJMogwA/uwpofVSlqafBoheGz1LiCKlY25nCsJF43ELR0T7B+AA",
   "mtime": 1797134985747.255
+ },
+ "gucci-sandalias-maxi-gg-canvas-arena-ebano": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQABAAA4BaJQBOgB7HYnd2kgD+7Cmh9TIQynRWoOaYofGJNwAnmUZKoqUmXajhd42kQghN2BgAAA==",
+  "mtime": 1797190438583.7627
  },
  "gucci-sandalias-maxi-gg-canvas-beige-azul-marino": {
   "w": 1024,
@@ -293,6 +341,32 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQABAAA4BaJQBOgB6Qg5APloAA/uwpofVOtZfT2qPTDroWtFLIa9DS4TnP4q6gT5BcEYDikojWQi5/2AWAAA==",
   "mtime": 1797188035445.5513
+ },
+ "hermes-sandalia-de-velcro-blanco-negro": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAwAgCdASoQABAAA4BaJYwCdAD2PIybyum0kAD+7sciI8mRMG3EcCRrpkGOuihJxUCs9DhCwfoHycvEyygAAA==",
+  "mtime": 1797190438585.7651
+ },
+ "louis-vuitton-pool-pillow-comfort-azul-blanco": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQABAAA4BaJYwCdAD2OvXN28AA/u7HIiPJkS+v8L5BdjBQ76YAJdUjqtN3S7d2pJllAAAA",
+  "mtime": 1797190438584.687
  },
  "louis-vuitton-pool-pillow-comfort-ebano-dorado": {
   "w": 1024,
@@ -479,6 +553,18 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQABAAA4BaJYwCdAD2NwvX1oMIAP7sKaH1UpbUNX+PYNlJqCVM7tmhTcxPjRxuJY9D4VCTT0cGpUfNjsI+uTl4mWUAAA==",
   "mtime": 1797188035527.205
+ },
+ "prada-sandalia-plataforma-de-tiras-blanco": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJYwCdAD2PDi3h+AA/u7HIiPJkVqz6RxXRZY4sVAG815lkG/71gMTlf/vqBrAn+uf4hQeHdDbAAAA",
+  "mtime": 1797190438585.4343
  },
  "prada-sandalia-plataforma-de-tiras-negro": {
   "w": 1024,

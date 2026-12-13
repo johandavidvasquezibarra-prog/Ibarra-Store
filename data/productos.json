@@ -281,6 +281,34 @@
     }
   },
   {
+    "id": "IBS-014",
+    "referencia": "IBS-014",
+    "slug": "gucci-sandalias-maxi-gg-canvas-arena-ebano",
+    "marca": "Gucci",
+    "nombre": "Gucci Sandalias Maxi GG Canvas",
+    "color": "Arena / Ébano",
+    "categoria": "chanclas",
+    "genero": "unisex",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-sandalias-maxi-gg-canvas-arena-ebano.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9383.png#3",
+      "nombreCatalogoOriginal": "Gucci Maxi GG canvas sandalias arena ebano",
+      "imagenFinalOriginal": null,
+      "notas": "Foto con marca enviada por el dueño (foto 83). Coincide con la referencia del catálogo original."
+    }
+  },
+  {
     "id": "IBS-015",
     "referencia": "IBS-015",
     "slug": "saint-laurent-tacon-cassandra-negro",
@@ -421,6 +449,34 @@
     }
   },
   {
+    "id": "IBS-022",
+    "referencia": "IBS-022",
+    "slug": "gucci-sandalias-gg-slide-arena-ebano",
+    "marca": "Gucci",
+    "nombre": "Gucci Sandalias GG Slide",
+    "color": "Arena / Ébano",
+    "categoria": "sandalias",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-sandalias-gg-slide-arena-ebano.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9381.png#3",
+      "nombreCatalogoOriginal": "Gucci GG slide sandalias arena ebano",
+      "imagenFinalOriginal": null,
+      "notas": "Foto con marca enviada por el dueño (foto 84). Coincide con la referencia del catálogo original."
+    }
+  },
+  {
     "id": "IBS-023",
     "referencia": "IBS-023",
     "slug": "gucci-sandalias-maxi-gg-canvas-beige-azul-marino",
@@ -533,6 +589,34 @@
     }
   },
   {
+    "id": "IBS-028",
+    "referencia": "IBS-028",
+    "slug": "gucci-sandalias-gg-arena-ebano",
+    "marca": "Gucci",
+    "nombre": "Gucci Sandalias GG",
+    "color": "Arena / Ébano",
+    "categoria": "chanclas",
+    "genero": "unisex",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-sandalias-gg-arena-ebano.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9379.png#1",
+      "nombreCatalogoOriginal": "Gucci GG sandalias arena ebano",
+      "imagenFinalOriginal": null,
+      "notas": "Foto con marca enviada por el dueño (foto 86). Coincide con la referencia del catálogo original."
+    }
+  },
+  {
     "id": "IBS-029",
     "referencia": "IBS-029",
     "slug": "louis-vuitton-trainer-blanco-negro",
@@ -614,6 +698,34 @@
       "nombreCatalogoOriginal": "Gucci Re-Web azul beige",
       "imagenFinalOriginal": "producto_15.jpg",
       "notas": "Azul claro acolchado: IBS-032 (IBS-007 es azul intenso degradado). Candidatos automaticos por color: IBS-014 (0.1874), IBS-033 (0.2072), IBS-022 (0.2454)."
+    }
+  },
+  {
+    "id": "IBS-033",
+    "referencia": "IBS-033",
+    "slug": "louis-vuitton-pool-pillow-comfort-azul-blanco",
+    "marca": "Louis Vuitton",
+    "nombre": "Louis Vuitton Pool Pillow Comfort",
+    "color": "Azul / Blanco",
+    "categoria": "chanclas",
+    "genero": "unisex",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "louis-vuitton-pool-pillow-comfort-azul-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9378.png#2",
+      "nombreCatalogoOriginal": "Louis Vuitton Pool Pillow Comfort azul blanco",
+      "imagenFinalOriginal": null,
+      "notas": "Foto con marca enviada por el dueño (foto 85). Coincide con la referencia del catálogo original."
     }
   },
   {
@@ -1149,6 +1261,90 @@
     }
   },
   {
+    "id": "IBS-053",
+    "referencia": "IBS-053",
+    "slug": "gucci-mule-plataforma-gg-perforado-camel",
+    "marca": "Gucci",
+    "nombre": "Gucci Mule Plataforma GG Perforado",
+    "color": "Camel",
+    "categoria": "sandalias",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-mule-plataforma-gg-perforado-camel.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 87",
+      "notas": "Mule de goma con plataforma y GG perforado. No aparece en el catalogo original. Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-054",
+    "referencia": "IBS-054",
+    "slug": "prada-sandalia-plataforma-de-tiras-blanco",
+    "marca": "Prada",
+    "nombre": "Prada Sandalia Plataforma de Tiras",
+    "color": "Blanco",
+    "categoria": "sandalias",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "prada-sandalia-plataforma-de-tiras-blanco.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 88",
+      "notas": "Mismo modelo que IBS-040 en blanco (posible Monolith). Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-055",
+    "referencia": "IBS-055",
+    "slug": "hermes-sandalia-de-velcro-blanco-negro",
+    "marca": "Hermès",
+    "nombre": "Hermès Sandalia de Velcro",
+    "color": "Blanco / Negro",
+    "categoria": "sandalias",
+    "genero": "unisex",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "hermes-sandalia-de-velcro-blanco-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 89",
+      "notas": "Sandalia Hermes con correa H y velcro (posible Chypre). Confirmar nombre."
+    }
+  },
+  {
     "id": "IBS-001",
     "referencia": "IBS-001",
     "slug": "gucci-sandalia-plataforma-angelina-negro-blanco",
@@ -1227,32 +1423,6 @@
     }
   },
   {
-    "id": "IBS-014",
-    "referencia": "IBS-014",
-    "slug": "gucci-sandalias-maxi-gg-canvas-arena-ebano",
-    "marca": "Gucci",
-    "nombre": "Gucci Sandalias Maxi GG Canvas",
-    "color": "Arena / Ébano",
-    "categoria": "chanclas",
-    "genero": "unisex",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9383.png#3",
-      "nombreCatalogoOriginal": "Gucci Maxi GG canvas sandalias arena ebano",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-016",
     "referencia": "IBS-016",
     "slug": "louis-vuitton-skate-negro-black-crystal",
@@ -1305,32 +1475,6 @@
     }
   },
   {
-    "id": "IBS-022",
-    "referencia": "IBS-022",
-    "slug": "gucci-sandalias-gg-slide-arena-ebano",
-    "marca": "Gucci",
-    "nombre": "Gucci Sandalias GG Slide",
-    "color": "Arena / Ébano",
-    "categoria": "chanclas",
-    "genero": "unisex",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9381.png#3",
-      "nombreCatalogoOriginal": "Gucci GG slide sandalias arena ebano",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-027",
     "referencia": "IBS-027",
     "slug": "gucci-slide-web-negro-rojo-verde",
@@ -1357,32 +1501,6 @@
     }
   },
   {
-    "id": "IBS-028",
-    "referencia": "IBS-028",
-    "slug": "gucci-sandalias-gg-arena-ebano",
-    "marca": "Gucci",
-    "nombre": "Gucci Sandalias GG",
-    "color": "Arena / Ébano",
-    "categoria": "sandalias",
-    "genero": "unisex",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9379.png#1",
-      "nombreCatalogoOriginal": "Gucci GG sandalias arena ebano",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
     "id": "IBS-030",
     "referencia": "IBS-030",
     "slug": "gucci-slide-web-blanco-rojo-verde",
@@ -1404,32 +1522,6 @@
       "estado": "pendiente",
       "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9379.png#3",
       "nombreCatalogoOriginal": "Gucci Web slide blanco rojo verde",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-033",
-    "referencia": "IBS-033",
-    "slug": "louis-vuitton-pool-pillow-comfort-azul-blanco",
-    "marca": "Louis Vuitton",
-    "nombre": "Louis Vuitton Pool Pillow Comfort",
-    "color": "Azul / Blanco",
-    "categoria": "chanclas",
-    "genero": "unisex",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9378.png#2",
-      "nombreCatalogoOriginal": "Louis Vuitton Pool Pillow Comfort azul blanco",
       "imagenFinalOriginal": null,
       "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
     }
