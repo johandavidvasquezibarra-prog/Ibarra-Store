@@ -72,6 +72,19 @@
   "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAwAgCdASoQABAAA4BaJYwCdAD2O++hiZTrUAD+7qkQ18f4/FiVXFQb5//YRoxlj0K67ei4Q3fGb7A28JQi4DEd4Iuf9gFgAAA=",
   "mtime": 1797188035448.848
  },
+ "chanel-cc-runner-crema-negro": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQABAAA4BaJYwCdAEPAIDRbxHAAP7uxuC6MaI8QRAn76rWriofg+CkBCOQYurI/jyMgO5SKYNJm7k5eJllAAAA",
+  "mtime": 1797192938804.5457
+ },
  "chanel-cc-runner-plata-blanco": {
   "w": 2000,
   "h": 2000,
@@ -84,6 +97,19 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQABAAA4BaJYwCdAD2PIx/oXB8AP7uxyIjyZEmtD2s6kDQHoOzWRoZXap+GY6q/ueEiFlIryTiAcnLxMsoAA==",
   "mtime": 1797188035428.9695
+ },
+ "chanel-cc-runner-rosa": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQABAAA4BaJYwCdAD2PMK0mCuAAP7uxyIjyZEmq4vtRAkE2RAIYa+djmH2YvuD1Ifrv70JP6L5C7eTl4mfIAAA",
+  "mtime": 1797192938802.237
  },
  "chanel-cc-runner-verde-oliva-plomo-vino": {
   "w": 1024,
@@ -132,6 +158,18 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQABAAA4BaJQBOgB7HgDre5gAA/u6pENfH+S5qYYQQT/JoXBKSttgW2tXJHjQZfDwwMLSIQQm7AwAA",
   "mtime": 1797190438585.174
+ },
+ "gucci-mule-plataforma-gg-perforado-negro": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OwLTr1AAAP7uxyIjrI6NM7NSECqGQqDrMPaIuf9gFgAA",
+  "mtime": 1797192938800.2444
  },
  "gucci-re-web-azul-beige": {
   "w": 2000,
@@ -306,6 +344,19 @@
   "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQABAAA4BaJYwCdAD2Ovzr4QXAAP7uqRDXx/kt9OBbEbf9wLU5ohQqA11Kd9cnLxMsoAAA",
   "mtime": 1797134985751.255
  },
+ "gucci-tenis-bota-gg-canvas-beige-ebano": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQABAAA4BaJYwCdAEPhx8GtYKcMAD+7sbgu1W131UJ0kPyJI/t2d8nOYgfhDeUTr/xfsLXXpLwReGbJ2GAAA==",
+  "mtime": 1797192938804.179
+ },
  "gucci-tenis-plataforma-gg-canvas-beige-ebano": {
   "w": 1024,
   "h": 1024,
@@ -341,6 +392,19 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQABAAA4BaJQBOgB6Qg5APloAA/uwpofVOtZfT2qPTDroWtFLIa9DS4TnP4q6gT5BcEYDikojWQi5/2AWAAA==",
   "mtime": 1797188035445.5513
+ },
+ "hermes-chancla-h-negro": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQABAAA4BaJYwCdAEO9rE8KgAA/u7G4Loxo7hvBrgQsHhroC4rII8oPDuhtgAA",
+  "mtime": 1797192938803.7585
  },
  "hermes-sandalia-de-velcro-blanco-negro": {
   "w": 2000,
@@ -590,6 +654,19 @@
   "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OwOa+IGAAP7uxyIjyZEwIuLty808Fcg8UDpSLn/YBYAA",
   "mtime": 1797134985755.255
  },
+ "saint-laurent-tacon-destalonado-con-puntera-dorada-negro-dorado": {
+  "w": 2000,
+  "h": 2000,
+  "anchos": [
+   480,
+   960,
+   1600,
+   2000
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADQAQCdASoQABAAA4BaJYwCdAEO92lTsAD+7sbgujGjrCOmxDH5lyFxfzNgV42JDewfgAAA",
+  "mtime": 1797192938801.9065
+ },
  "valentino-tenis-con-taches-blanco": {
   "w": 1024,
   "h": 1024,
@@ -601,5 +678,17 @@
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJYwCdAD0dAquUcgA/u7HIiPGIHwa0IrgMqCA2rirn1HweFxli2RNWYHfJP7XX5JaqUWZIuf9gFgA",
   "mtime": 1797188035449.727
+ },
+ "valentino-tenis-plataforma-con-tacha-negro": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(40,24,24)",
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQABAAA4BaJYwCdAD2OzPuYAD+7sciI6yOj+ZnSSrcr9SV/AQwYi5/2AWAAA==",
+  "mtime": 1797192938801.2864
  }
 }

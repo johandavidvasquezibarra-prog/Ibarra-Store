@@ -1345,6 +1345,202 @@
     }
   },
   {
+    "id": "IBS-056",
+    "referencia": "IBS-056",
+    "slug": "gucci-mule-plataforma-gg-perforado-negro",
+    "marca": "Gucci",
+    "nombre": "Gucci Mule Plataforma GG Perforado",
+    "color": "Negro",
+    "categoria": "sandalias",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-mule-plataforma-gg-perforado-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 110",
+      "notas": "Mismo modelo que IBS-053 en negro. Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-057",
+    "referencia": "IBS-057",
+    "slug": "valentino-tenis-plataforma-con-tacha-negro",
+    "marca": "Valentino",
+    "nombre": "Valentino Tenis Plataforma con Tacha",
+    "color": "Negro",
+    "categoria": "tenis",
+    "genero": "unisex",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "valentino-tenis-plataforma-con-tacha-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 111",
+      "notas": "Tenis Valentino de plataforma con tacha (posible One Stud XL). Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-058",
+    "referencia": "IBS-058",
+    "slug": "saint-laurent-tacon-destalonado-con-puntera-dorada-negro-dorado",
+    "marca": "Saint Laurent",
+    "nombre": "Saint Laurent Tacón Destalonado con Puntera Dorada",
+    "color": "Negro / Dorado",
+    "categoria": "tacones",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "saint-laurent-tacon-destalonado-con-puntera-dorada-negro-dorado.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 112",
+      "notas": "Slingback de punta con puntera metalica dorada. Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-059",
+    "referencia": "IBS-059",
+    "slug": "chanel-cc-runner-rosa",
+    "marca": "Chanel",
+    "nombre": "Chanel CC Runner",
+    "color": "Rosa",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "chanel-cc-runner-rosa.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 113",
+      "notas": "Mismo modelo que IBS-042 en rosa. Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-060",
+    "referencia": "IBS-060",
+    "slug": "hermes-chancla-h-negro",
+    "marca": "Hermès",
+    "nombre": "Hermès Chancla H",
+    "color": "Negro",
+    "categoria": "chanclas",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "hermes-chancla-h-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 114",
+      "notas": "Chancla plana con correa H (posible Oran). Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-061",
+    "referencia": "IBS-061",
+    "slug": "gucci-tenis-bota-gg-canvas-beige-ebano",
+    "marca": "Gucci",
+    "nombre": "Gucci Tenis Bota GG Canvas",
+    "color": "Beige / Ébano",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "gucci-tenis-bota-gg-canvas-beige-ebano.jpg"
+    ],
+    "identificacion": {
+      "confianza": "baja",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 115",
+      "notas": "Version de caña alta de IBS-045 (posible Tennis 1977 alto). Confirmar nombre."
+    }
+  },
+  {
+    "id": "IBS-062",
+    "referencia": "IBS-062",
+    "slug": "chanel-cc-runner-crema-negro",
+    "marca": "Chanel",
+    "nombre": "Chanel CC Runner",
+    "color": "Crema / Negro",
+    "categoria": "tenis",
+    "genero": "dama",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "chanel-cc-runner-crema-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "foto 116",
+      "notas": "Mismo modelo que IBS-042 en crema con CC negro. Confirmar nombre."
+    }
+  },
+  {
     "id": "IBS-001",
     "referencia": "IBS-001",
     "slug": "gucci-sandalia-plataforma-angelina-negro-blanco",
