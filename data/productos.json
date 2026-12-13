@@ -513,6 +513,33 @@
     }
   },
   {
+    "id": "IBS-042",
+    "referencia": "IBS-042",
+    "slug": "chanel-cc-runner-verde-oliva-plomo-vino",
+    "marca": "Chanel",
+    "nombre": "Chanel CC Runner",
+    "color": "Verde oliva / Plomo / Vino",
+    "categoria": "tenis",
+    "precio": null,
+    "precioAnterior": null,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "chanel-cc-runner-verde-oliva-plomo-vino.jpg"
+    ],
+    "identificacion": {
+      "confianza": "media",
+      "estado": "pendiente",
+      "fuente": null,
+      "nombreCatalogoOriginal": null,
+      "imagenFinalOriginal": "producto_41.jpg",
+      "notas": "Mismo modelo que IBS-004 (Chanel CC Runner) en otro color; este color no aparece en las capturas del catalogo original. Confirmar referencia y color."
+    }
+  },
+  {
     "id": "IBS-001",
     "referencia": "IBS-001",
     "slug": "gucci-sandalia-plataforma-angelina-negro-blanco",

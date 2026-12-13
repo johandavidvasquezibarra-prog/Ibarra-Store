@@ -2,6 +2,8 @@
 
 Generado a partir de `data/productos.json`. Ningún precio fue asignado: todos están como **Precio por confirmar**.
 
+Tallas por defecto (mientras no se confirmen las reales): tenis, sneakers y chanclas 36–44; sandalias 36–42 y 44; tacones 36–40 y 44 (se quitó la 35 y se agregó la 44 por pedido del dueño). La sección **Sneakers** está creada y sale como "Próximamente" hasta que se le asignen referencias (`"categoria": "sneakers"`).
+
 ## 1. Imágenes sin referencia en el catálogo original (confianza baja)
 
 Producto con marca visible pero que no aparece en las capturas: confirmar nombre comercial, referencia y precio.
@@ -14,6 +16,7 @@ Producto con marca visible pero que no aparece en las capturas: confirmar nombre
 
 - **IBS-005** · Balenciaga Track · Negro / Blanco — Track totalmente negro con cordones de borde blanco; el catalogo original lo lista como 'negro blanco'. Confirmar color.
 - **IBS-023** · Gucci Sandalias Maxi GG Canvas · Beige / Azul marino — El catalogo original la llama 'Maxi GG'; en la imagen final el estampado GG se ve de tamano estandar. Confirmar.
+- **IBS-042** · Chanel CC Runner · Verde oliva / Plomo / Vino — imagen recibida `producto_41.jpg`. Mismo modelo que IBS-004 (CC Runner plata/blanco) pero en un color que no aparece en el catálogo original. Confirmar referencia y color.
 
 ## 3. Coincidencias claras (confianza alta) — solo falta precio y aprobar
 

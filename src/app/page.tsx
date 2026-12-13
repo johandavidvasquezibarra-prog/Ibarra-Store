@@ -13,27 +13,27 @@ export default function Inicio() {
 
   return (
     <>
-      {/* HERO: logo oficial completo + llamado a la accion debajo (nunca encima del logo) */}
-      <section className="relative isolate overflow-hidden">
+      {/* HERO: banner del logo a pantalla completa (cubre tambien la zona del encabezado) */}
+      <section className="relative isolate -mt-16 flex h-[100svh] max-h-[1100px] min-h-[600px] flex-col justify-end overflow-hidden sm:-mt-[72px] sm:h-[94svh]">
         <h1 className="sr-only">
           {tienda.nombre} {tienda.firma} — {tienda.eslogan}
         </h1>
-        <div className="relative mx-auto max-w-6xl">
+        <picture>
+          <source media="(min-aspect-ratio: 1/1)" srcSet="/marca/hero-1600.webp 1600w, /marca/hero-2560.webp 2560w, /marca/hero-3840.webp 3840w" sizes="100vw" />
           <img
-            src="/marca/logo-1200.webp"
-            srcSet="/marca/logo-640.webp 640w, /marca/logo-1200.webp 1200w"
-            sizes="(min-width: 1152px) 1152px, 100vw"
+            src="/marca/hero-movil-1080.webp"
+            srcSet="/marca/hero-movil-720.webp 720w, /marca/hero-movil-1080.webp 1080w"
+            sizes="100vw"
             alt={`${tienda.nombre} ${tienda.firma}`}
             fetchPriority="high"
-            width={1200}
-            height={1200}
-            className="aspect-[5/4] w-full object-cover object-center sm:aspect-[2/1]"
+            decoding="async"
+            className="absolute inset-0 -z-20 h-full w-full bg-[#4a3f33] object-cover object-center"
           />
-          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(15,10,7,0.9)_100%)]" />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/5 bg-gradient-to-t from-cafe-950 to-transparent" />
-        </div>
-        <div className="relative mx-auto flex max-w-7xl flex-col items-center px-5 pb-10 text-center sm:-mt-6 sm:pb-16">
-          <p className="mb-6 max-w-md animate-aparecer text-[15px] leading-relaxed text-crema/90 sm:text-lg">{tienda.eslogan}</p>
+        </picture>
+        <div className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-28 bg-gradient-to-b from-cafe-950/70 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[42%] bg-gradient-to-t from-cafe-950 via-cafe-950/60 to-transparent" />
+        <div className="relative mx-auto flex w-full max-w-7xl flex-col items-center px-5 pb-28 text-center sm:pb-16">
+          <p className="mb-6 max-w-md animate-aparecer text-[15px] leading-relaxed text-crema/90 drop-shadow sm:text-lg">{tienda.eslogan}</p>
           <div className="flex w-full max-w-md animate-aparecer flex-col gap-3 sm:flex-row sm:justify-center">
             <Link href="/catalogo/" className="boton-oro inline-flex h-12 items-center justify-center gap-2 rounded-full px-8 text-[13px] font-bold uppercase tracking-[0.18em]">
               Explorar catálogo <IconoFlecha className="h-4 w-4" />
@@ -42,7 +42,7 @@ export default function Inicio() {
               href={enlaceWhatsApp("Hola, vengo de la página de IBARRA STORE y quiero asesoría.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-crema/25 px-7 text-[13px] font-semibold uppercase tracking-[0.14em] transition hover:border-oro-400/70"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-crema/25 bg-cafe-950/30 px-7 text-[13px] font-semibold uppercase tracking-[0.14em] backdrop-blur-sm transition hover:border-oro-400/70"
             >
               <IconoWhatsApp className="h-[18px] w-[18px] text-[#4fd47a]" /> Asesoría
             </a>
@@ -64,18 +64,24 @@ export default function Inicio() {
       {/* CATEGORIAS */}
       <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
         <Encabezado titulo="Categorías" subtitulo="Encuentra tu estilo" />
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
           {categoriasConProductos.map((c) => {
             const lista = productos.filter((p) => p.categoria === c.id);
             const portada = lista.find((p) => p.destacado) ?? lista[0];
             return (
               <Link key={c.id} href={`/catalogo/?categoria=${c.id}`} className="group relative overflow-hidden rounded-xl border border-white/5">
-                <ImagenProducto archivo={portada.imagenes[0]} alt={c.nombre} sizes="(min-width: 1024px) 25vw, 50vw" className="transition duration-500 group-hover:scale-105" />
+                {portada ? (
+                  <ImagenProducto archivo={portada.imagenes[0]} alt={c.nombre} sizes="(min-width: 1024px) 20vw, (min-width: 640px) 33vw, 50vw" className="transition duration-500 group-hover:scale-105" />
+                ) : (
+                  <div className="flex aspect-square w-full items-center justify-center bg-[radial-gradient(ellipse_at_top,#3a2a1d_0%,#140d08_75%)]">
+                    <span className="rounded-full border border-oro-400/40 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.25em] text-oro-300 sm:text-[11px]">Próximamente</span>
+                  </div>
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-3 sm:p-5">
                   <h3 className="font-display text-lg tracking-wider text-crema sm:text-2xl">{c.nombre}</h3>
                   <p className="text-[11px] text-crema/70 sm:text-sm">
-                    {lista.length} {lista.length === 1 ? "referencia" : "referencias"}
+                    {lista.length === 0 ? c.descripcion : `${lista.length} ${lista.length === 1 ? "referencia" : "referencias"}`}
                   </p>
                 </div>
               </Link>

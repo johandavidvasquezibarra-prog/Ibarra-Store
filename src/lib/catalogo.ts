@@ -47,6 +47,8 @@ export interface Categoria {
   id: string;
   nombre: string;
   descripcion: string;
+  /** Mostrar la categoria aunque aun no tenga productos (sale como "Próximamente"). */
+  mostrarSiempre?: boolean;
 }
 
 export interface ImagenMeta {
@@ -63,7 +65,11 @@ export const productos = todosLosProductos.filter((p) => p.publicado && p.imagen
 const imagenes = imagenesJson as Record<string, ImagenMeta>;
 
 export const categorias: Categoria[] = tienda.categorias;
-export const categoriasConProductos = categorias.filter((c) => productos.some((p) => p.categoria === c.id));
+export const categoriasConProductos = categorias.filter((c) => c.mostrarSiempre || productos.some((p) => p.categoria === c.id));
+
+export function categoriaVacia(id: string) {
+  return !productos.some((p) => p.categoria === id);
+}
 
 export function getProducto(slug: string) {
   return productos.find((p) => p.slug === slug);

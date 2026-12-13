@@ -4,7 +4,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { IconoBuscar, IconoCerrar } from "@/components/iconos";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
-import { categoriasConProductos, coincideBusqueda, productos } from "@/lib/catalogo";
+import { categoriaVacia, categoriasConProductos, coincideBusqueda, nombreCategoria, productos } from "@/lib/catalogo";
 
 const POR_PAGINA = 24;
 type Orden = "destacados" | "precio-asc" | "precio-desc" | "nombre";
@@ -155,8 +155,17 @@ export function Catalogo() {
       {/* Resultados */}
       {resultado.length === 0 ? (
         <div className="py-24 text-center">
-          <p className="font-display text-xl">Sin resultados</p>
-          <p className="mt-2 text-sm text-crema-muted">Prueba con otra referencia, marca o color.</p>
+          {categoria && categoriaVacia(categoria) ? (
+            <>
+              <p className="font-display text-xl">{nombreCategoria(categoria)}: próximamente</p>
+              <p className="mt-2 text-sm text-crema-muted">Muy pronto subiremos nuevas referencias en esta sección.</p>
+            </>
+          ) : (
+            <>
+              <p className="font-display text-xl">Sin resultados</p>
+              <p className="mt-2 text-sm text-crema-muted">Prueba con otra referencia, marca o color.</p>
+            </>
+          )}
           {hayFiltros && (
             <button
               type="button"

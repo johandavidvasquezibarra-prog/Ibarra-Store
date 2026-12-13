@@ -12,6 +12,16 @@ export function Encabezado() {
   const { unidades, listo } = useCarrito();
   const [abierto, setAbierto] = useState(false);
   const ruta = usePathname();
+  const [arriba, setArriba] = useState(true);
+  // En la portada el menu es transparente sobre el banner hasta que se hace scroll.
+  const transparente = ruta === "/" && arriba && !abierto;
+
+  useEffect(() => {
+    const alScroll = () => setArriba(window.scrollY < 24);
+    alScroll();
+    window.addEventListener("scroll", alScroll, { passive: true });
+    return () => window.removeEventListener("scroll", alScroll);
+  }, []);
 
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => setAbierto(false), [ruta]);
@@ -26,7 +36,11 @@ export function Encabezado() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-white/5 bg-cafe-950/80 backdrop-blur-xl supports-[backdrop-filter]:bg-cafe-950/65">
+    <header
+      className={`sticky top-0 z-40 border-b transition-colors duration-300 ${
+        transparente ? "border-transparent bg-transparent" : "border-white/5 bg-cafe-950/80 backdrop-blur-xl supports-[backdrop-filter]:bg-cafe-950/65"
+      }`}
+    >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:h-[72px] sm:px-6">
         <button
           type="button"
@@ -37,7 +51,7 @@ export function Encabezado() {
           <IconoMenu className="h-6 w-6" />
         </button>
 
-        <div className="lg:flex-1">
+        <div className={`transition-opacity duration-300 lg:flex-1 ${transparente ? "pointer-events-none opacity-0" : "opacity-100"}`}>
           <Logo tamano="md" />
         </div>
 

@@ -9,7 +9,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJQBOgB7HmETLFMAA/uwH8EeTIzPOYYd4gBGd6FmbBsMkS4a68UfIEdReEoRcJNkXynk5eJllAAAA",
-  "mtime": 1797119105428.6865
+  "mtime": 1797134985743.2214
  },
  "balenciaga-track-blanco": {
   "w": 1024,
@@ -21,7 +21,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJYwCdAD0jFQMIOAA/u7HIiPGIIIZmLcdXr11aiJnnC9MUSR+ufaSIV8HWdo4FxczPR20biZD2AAA",
-  "mtime": 1797119105402.2922
+  "mtime": 1797134985744.057
  },
  "balenciaga-track-negro-blanco": {
   "w": 2000,
@@ -34,7 +34,19 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAQCdASoQABAAA4BaJYwCdAD2OuySegAA/u7HIiPJkN1caaehpJthqy2jcTIewAA=",
-  "mtime": 1797119105426.3586
+  "mtime": 1797134985744.057
+ },
+ "chanel-cc-runner-verde-oliva-plomo-vino": {
+  "w": 1024,
+  "h": 1024,
+  "anchos": [
+   480,
+   960,
+   1024
+  ],
+  "color": "rgb(72,56,40)",
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQABAAA4BaJYwCdAD2Oxbue+IAAP7uxyIjyZDlVEr/TgpPqmzEfcqaJ+z0hMf7SUvrk63FDbAAAA==",
+  "mtime": 1797177164263.27
  },
  "chanel-sandalia-acolchada-de-velcro-negro": {
   "w": 1024,
@@ -46,7 +58,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQABAAA4BaJYwCdAD2Ou1/FswA/u7HIiPJkS+H1TVguEWtNwysQeHdDbAAAA==",
-  "mtime": 1797119105434.6226
+  "mtime": 1797134985744.057
  },
  "dior-sandalia-de-velcro-marfil": {
   "w": 1024,
@@ -58,7 +70,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQABAAA4BaJQBOgB6OmzzbNOIwAP7uxyIjxiB8DmR415oVvdeWXCK61eG4YEbLj396CUZ3ilV0cnW4oeiAAA==",
-  "mtime": 1797119105403.9592
+  "mtime": 1797134985744.057
  },
  "gucci-re-web-azul-beige": {
   "w": 2000,
@@ -71,7 +83,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAgCdASoQABAAA4BaJYwCdAD2Ozl8qu14AP7uxyIjyZD8W4cbXpSUgi8D75HBrLhBq2T6yET5HPEA5OXiZZQA",
-  "mtime": 1797119105422.4392
+  "mtime": 1797134985744.057
  },
  "gucci-rhyton-arena-rojo-verde": {
   "w": 1024,
@@ -83,7 +95,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAwAgCdASoQABAAA4BaJYwCdAD0f232heRmAAD+7sciI8ZGkJ2OM1FfFI38l11EjsxLNp/IbM5/2Pa4AAA=",
-  "mtime": 1797119105416.1033
+  "mtime": 1797134985747.255
  },
  "gucci-rhyton-blanco": {
   "w": 2000,
@@ -96,7 +108,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQABAAA4BaJYwCdAD2PLe0Vob5gAD+7sciI8mRJqnjshhFYaVT7mj9sflUNg7Q8CL8td0it2NNeAcnLxMsoAAA",
-  "mtime": 1797119105408.8958
+  "mtime": 1797134985747.255
  },
  "gucci-sandalias-double-g-arena-ebano": {
   "w": 1024,
@@ -108,7 +120,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAADwAQCdASoQABAAA4BaJQBOgB7HX5l7nYAA/uwpofUyEIra22Zz25BoIiW1O9zCj3ELR0T7B+AAAA==",
-  "mtime": 1797119105398.2148
+  "mtime": 1797134985747.255
  },
  "gucci-sandalias-gg-supreme-canvas-beige-ebano": {
   "w": 1024,
@@ -120,7 +132,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQABAAA4BaJQBOgB7HbjJMogwA/uwpofVSlqafBoheGz1LiCKlY25nCsJF43ELR0T7B+AA",
-  "mtime": 1797119105420.4397
+  "mtime": 1797134985747.255
  },
  "gucci-sandalias-maxi-gg-canvas-beige-azul-marino": {
   "w": 1024,
@@ -132,7 +144,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQABAAA4BaJYwCdAD2Ov2eJuwA/u6pENfH+S4Mc/QcjSxjLTlUPGd6nJ5HfPLTdHJy8TLKAAA=",
-  "mtime": 1797119105413.8726
+  "mtime": 1797134985747.255
  },
  "gucci-slide-gg-supreme-angry-cat-beige-ebano": {
   "w": 2000,
@@ -145,7 +157,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAgCdASoQABAAA4BaJYwCdAD2Ovzr4QXAAP7uqRDXx/kt9OBbEbf9wLU5ohQqA11Kd9cnLxMsoAAA",
-  "mtime": 1797119105424.228
+  "mtime": 1797134985751.255
  },
  "louis-vuitton-pool-pillow-comfort-ebano-dorado": {
   "w": 1024,
@@ -157,7 +169,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OyZ3VpWAAP7uqRDXx/ktujlNkFCiMNWCK2jcTIz4AAAA",
-  "mtime": 1797119105418.456
+  "mtime": 1797134985751.255
  },
  "louis-vuitton-skate-beige-blanco": {
   "w": 2000,
@@ -170,7 +182,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQABAAA4BaJQBOgB7Hin7zDoAA/u7HIiPJkS1Ge9p/e3XGieufWORp8gcgEKAiWQ+tNQNYFznIbIi8M2RnwAAA",
-  "mtime": 1797119105431.9956
+  "mtime": 1797134985751.255
  },
  "louis-vuitton-trainer-blanco-negro": {
   "w": 1024,
@@ -182,7 +194,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoQABAAA4BaJYwCdAD0bTslYgAA/u7HIiPGIHwOT4cgfi6XK5wsCs9SJTlK9uzcFc5GOjto3EyHsAAA",
-  "mtime": 1797119105400.2048
+  "mtime": 1797134985751.255
  },
  "louis-vuitton-trainer-blanco-rojo": {
   "w": 1024,
@@ -194,7 +206,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJQBOgB6QduYKpoAA/u7HIiPGIIIYJshujOOUracd3yVs3PRpd8qofvP7y78LwReGbJ4fsAA=",
-  "mtime": 1797119105394.8623
+  "mtime": 1797134985751.255
  },
  "louis-vuitton-trainer-blanco-verde": {
   "w": 1024,
@@ -206,7 +218,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQABAAA4BaJYwCdAD0iawx3RAA/u7HIiPGIIIYJfFd9hm4W5OErmukck4cNAl+DVhbLQWuZIuf9gFgAAA=",
-  "mtime": 1797119105392.9714
+  "mtime": 1797134985751.255
  },
  "prada-sandalia-plataforma-de-tiras-negro": {
   "w": 1024,
@@ -218,7 +230,7 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQABAAA4BaJYwCdAD2OyTLThoA/u6pENfH+S5g0IPSrPRzeKpUHh3Q2wAAAA==",
-  "mtime": 1797119105411.1707
+  "mtime": 1797134985755.255
  },
  "saint-laurent-tacon-cassandra-negro": {
   "w": 1024,
@@ -230,6 +242,6 @@
   ],
   "color": "rgb(72,56,40)",
   "blur": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAgCdASoQABAAA4BaJYwCdAD2OwOa+IGAAP7uxyIjyZEwIuLty808Fcg8UDpSLn/YBYAA",
-  "mtime": 1797119105396.527
+  "mtime": 1797134985755.255
  }
 }

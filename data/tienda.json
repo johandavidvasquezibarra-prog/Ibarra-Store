@@ -7,24 +7,114 @@
   "moneda": "COP",
   "urlSitio": "https://ibarra-store.vercel.app",
   "tallasPorDefecto": {
-    "tenis": ["35", "36", "37", "38", "39", "40", "41", "42", "43"],
-    "sandalias": ["35", "36", "37", "38", "39", "40", "41", "42"],
-    "chanclas": ["35", "36", "37", "38", "39", "40", "41", "42", "43"],
-    "tacones": ["35", "36", "37", "38", "39", "40"],
-    "ropa": ["S", "M", "L", "XL"]
+    "tenis": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sneakers": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "sandalias": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "44"
+    ],
+    "chanclas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "tacones": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "44"
+    ],
+    "ropa": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ]
   },
   "categorias": [
-    { "id": "tenis", "nombre": "Tenis", "descripcion": "Sneakers de diseño" },
-    { "id": "sandalias", "nombre": "Sandalias", "descripcion": "Comodidad con estilo" },
-    { "id": "chanclas", "nombre": "Chanclas", "descripcion": "Slides y pool slides" },
-    { "id": "tacones", "nombre": "Tacones", "descripcion": "Elegancia para cada ocasión" },
-    { "id": "ropa", "nombre": "Ropa", "descripcion": "Próximamente" }
+    {
+      "id": "tenis",
+      "nombre": "Tenis",
+      "descripcion": "Sneakers de diseño"
+    },
+    {
+      "id": "sneakers",
+      "nombre": "Sneakers",
+      "descripcion": "Nuevas referencias muy pronto",
+      "mostrarSiempre": true
+    },
+    {
+      "id": "sandalias",
+      "nombre": "Sandalias",
+      "descripcion": "Comodidad con estilo"
+    },
+    {
+      "id": "chanclas",
+      "nombre": "Chanclas",
+      "descripcion": "Slides y pool slides"
+    },
+    {
+      "id": "tacones",
+      "nombre": "Tacones",
+      "descripcion": "Elegancia para cada ocasión"
+    },
+    {
+      "id": "ropa",
+      "nombre": "Ropa",
+      "descripcion": "Próximamente"
+    }
   ],
   "beneficios": [
-    { "titulo": "Atención personalizada", "texto": "Te asesoramos directamente por WhatsApp antes, durante y después de tu compra." },
-    { "titulo": "Pedido en minutos", "texto": "Arma tu carrito, elige tallas y envía tu pedido completo con un solo toque." },
-    { "titulo": "Asesoría de tallas", "texto": "Confirmamos contigo la talla y la disponibilidad de cada referencia." },
-    { "titulo": "Selección premium", "texto": "Cada modelo es elegido y presentado con el estándar de IBARRA STORE." }
+    {
+      "titulo": "Atención personalizada",
+      "texto": "Te asesoramos directamente por WhatsApp antes, durante y después de tu compra."
+    },
+    {
+      "titulo": "Pedido en minutos",
+      "texto": "Arma tu carrito, elige tallas y envía tu pedido completo con un solo toque."
+    },
+    {
+      "titulo": "Asesoría de tallas",
+      "texto": "Confirmamos contigo la talla y la disponibilidad de cada referencia."
+    },
+    {
+      "titulo": "Selección premium",
+      "texto": "Cada modelo es elegido y presentado con el estándar de IBARRA STORE."
+    }
   ],
   "sobreNosotros": "En IBARRA STORE creemos que el calzado dice mucho de quien lo usa. Seleccionamos cada referencia pensando en diseño, comodidad y presencia, y te acompañamos personalmente en cada pedido para que compres con total confianza."
 }
