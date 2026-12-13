@@ -3,12 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "imagenes": "node scripts/procesar-imagenes.mjs",
+    "validar": "node scripts/validar-catalogo.mjs",
+    "csv:exportar": "node scripts/exportar-csv.mjs",
+    "csv:importar": "node scripts/importar-csv.mjs",
+    "predev": "npm run imagenes",
     "dev": "next dev",
+    "prebuild": "npm run imagenes && npm run validar",
     "build": "next build",
-    "start": "next start",
+    "start": "npx serve@14 out",
     "lint": "eslint"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cinzel": "^5.3.1",
     "next": "16.5.1",
     "react": "19.3.1",
     "react-dom": "19.3.1"
@@ -20,6 +28,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "sharp": "^0.35.6",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

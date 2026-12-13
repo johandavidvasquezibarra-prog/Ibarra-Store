@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Identidad IBARRA STORE: chocolate profundo + oro */
+@theme {
+  --color-cafe-950: #0f0a07;
+  --color-cafe-900: #17100b;
+  --color-cafe-850: #1d140e;
+  --color-cafe-800: #261a12;
+  --color-cafe-700: #36261b;
+  --color-cafe-600: #4a3526;
+  --color-oro-200: #f6e3ae;
+  --color-oro-300: #ecc977;
+  --color-oro-400: #d9ad55;
+  --color-oro-500: #c39441;
+  --color-oro-600: #9a7130;
+  --color-crema: #f3ead9;
+  --color-crema-muted: #b9a993;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-display: "Cinzel", "Times New Roman", serif;
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --animate-aparecer: aparecer 0.5s ease-out both;
+  @keyframes aparecer {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
   }
 }
 
+html {
+  background: var(--color-cafe-950);
+  color-scheme: dark;
+  -webkit-tap-highlight-color: transparent;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 50% -200px, rgb(217 173 85 / 0.08), transparent 70%),
+    var(--color-cafe-950);
+  color: var(--color-crema);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.texto-oro {
+  background: linear-gradient(180deg, #fbe9b7 0%, #ecc977 28%, #c39441 62%, #f0cf80 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.borde-oro {
+  border-image: linear-gradient(90deg, transparent, #c39441, transparent) 1;
+}
+
+.boton-oro {
+  background: linear-gradient(180deg, #f0d184 0%, #d9ad55 45%, #b68737 100%);
+  color: #1a120b;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.35) inset, 0 8px 24px -10px rgb(217 173 85 / 0.6);
+}
+.boton-oro:hover { filter: brightness(1.06); }
+.boton-oro:disabled { filter: grayscale(0.6) brightness(0.7); cursor: not-allowed; }
+
+.linea-oro {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgb(217 173 85 / 0.7), transparent);
+}
+
+.scroll-oculto { scrollbar-width: none; }
+.scroll-oculto::-webkit-scrollbar { display: none; }
+
+:focus-visible {
+  outline: 2px solid var(--color-oro-400);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

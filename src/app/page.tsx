@@ -1,69 +1,174 @@
-import Image from "next/image";
+import Link from "next/link";
+import { IconoChat, IconoEscudo, IconoEstrella, IconoFlecha, IconoRayo, IconoRegla, IconoWhatsApp } from "@/components/iconos";
+import { ImagenProducto } from "@/components/ImagenProducto";
+import { TarjetaProducto } from "@/components/TarjetaProducto";
+import { categoriasConProductos, productos, tienda } from "@/lib/catalogo";
+import { enlaceWhatsApp } from "@/lib/whatsapp";
 
-export default function Home() {
+const ICONOS_BENEFICIOS = [IconoChat, IconoRayo, IconoRegla, IconoEstrella];
+
+export default function Inicio() {
+  const destacados = (productos.some((p) => p.destacado) ? productos.filter((p) => p.destacado) : productos).slice(0, 8);
+  const vitrina = destacados.slice(0, 6);
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      {/* HERO: logo oficial completo + llamado a la accion debajo (nunca encima del logo) */}
+      <section className="relative isolate overflow-hidden">
+        <h1 className="sr-only">
+          {tienda.nombre} {tienda.firma} — {tienda.eslogan}
+        </h1>
+        <div className="relative mx-auto max-w-6xl">
+          <img
+            src="/marca/logo-1200.webp"
+            srcSet="/marca/logo-640.webp 640w, /marca/logo-1200.webp 1200w"
+            sizes="(min-width: 1152px) 1152px, 100vw"
+            alt={`${tienda.nombre} ${tienda.firma}`}
+            fetchPriority="high"
+            width={1200}
+            height={1200}
+            className="aspect-[5/4] w-full object-cover object-center sm:aspect-[2/1]"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_45%,rgba(15,10,7,0.9)_100%)]" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/5 bg-gradient-to-t from-cafe-950 to-transparent" />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="relative mx-auto flex max-w-7xl flex-col items-center px-5 pb-10 text-center sm:-mt-6 sm:pb-16">
+          <p className="mb-6 max-w-md animate-aparecer text-[15px] leading-relaxed text-crema/90 sm:text-lg">{tienda.eslogan}</p>
+          <div className="flex w-full max-w-md animate-aparecer flex-col gap-3 sm:flex-row sm:justify-center">
+            <Link href="/catalogo/" className="boton-oro inline-flex h-12 items-center justify-center gap-2 rounded-full px-8 text-[13px] font-bold uppercase tracking-[0.18em]">
+              Explorar catálogo <IconoFlecha className="h-4 w-4" />
+            </Link>
+            <a
+              href={enlaceWhatsApp("Hola, vengo de la página de IBARRA STORE y quiero asesoría.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-crema/25 px-7 text-[13px] font-semibold uppercase tracking-[0.14em] transition hover:border-oro-400/70"
+            >
+              <IconoWhatsApp className="h-[18px] w-[18px] text-[#4fd47a]" /> Asesoría
+            </a>
+          </div>
         </div>
-      </main>
+      </section>
+
+      {/* VITRINA DESLIZABLE */}
+      <section aria-label="Vitrina" className="mx-auto max-w-7xl">
+        <div className="scroll-oculto flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-2 sm:px-6 lg:grid lg:grid-cols-6 lg:overflow-visible">
+          {vitrina.map((p, i) => (
+            <Link key={p.id} href={`/producto/${p.slug}/`} className="w-[46%] shrink-0 snap-start overflow-hidden rounded-xl border border-white/5 sm:w-[30%] lg:w-auto">
+              <ImagenProducto archivo={p.imagenes[0]} alt={p.nombre} sizes="(min-width: 1024px) 16vw, 46vw" prioridad={i < 2} />
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* CATEGORIAS */}
+      <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
+        <Encabezado titulo="Categorías" subtitulo="Encuentra tu estilo" />
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+          {categoriasConProductos.map((c) => {
+            const lista = productos.filter((p) => p.categoria === c.id);
+            const portada = lista.find((p) => p.destacado) ?? lista[0];
+            return (
+              <Link key={c.id} href={`/catalogo/?categoria=${c.id}`} className="group relative overflow-hidden rounded-xl border border-white/5">
+                <ImagenProducto archivo={portada.imagenes[0]} alt={c.nombre} sizes="(min-width: 1024px) 25vw, 50vw" className="transition duration-500 group-hover:scale-105" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-3 sm:p-5">
+                  <h3 className="font-display text-lg tracking-wider text-crema sm:text-2xl">{c.nombre}</h3>
+                  <p className="text-[11px] text-crema/70 sm:text-sm">
+                    {lista.length} {lista.length === 1 ? "referencia" : "referencias"}
+                  </p>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* DESTACADOS */}
+      <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
+        <Encabezado titulo="Destacados" subtitulo="Lo más buscado" />
+        <div className="grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
+          {destacados.map((p) => (
+            <TarjetaProducto key={p.id} p={p} />
+          ))}
+        </div>
+        <div className="mt-10 flex justify-center">
+          <Link href="/catalogo/" className="inline-flex h-12 items-center gap-2 rounded-full border border-oro-500/50 px-8 text-[13px] font-semibold uppercase tracking-[0.18em] text-oro-300 transition hover:bg-oro-400/10">
+            Ver todo el catálogo ({productos.length}) <IconoFlecha className="h-4 w-4" />
+          </Link>
+        </div>
+      </section>
+
+      {/* COMO COMPRAR */}
+      <section id="como-comprar" className="mx-auto max-w-7xl scroll-mt-24 px-5 pt-16 sm:px-6 sm:pt-24">
+        <Encabezado titulo="Cómo comprar" subtitulo="Simple y personal" />
+        <ol className="grid gap-4 sm:grid-cols-3">
+          {[
+            ["Elige tus productos", "Explora el catálogo, selecciona talla y cantidad y añádelos al carrito."],
+            ["Revisa tu pedido", "Confirma referencias, tallas y cantidades en el resumen final."],
+            ["Envíalo por WhatsApp", "Tu pedido llega completo a nuestro chat y te confirmamos disponibilidad y pago."],
+          ].map(([t, d], i) => (
+            <li key={t} className="relative rounded-xl border border-white/5 bg-cafe-900 p-6">
+              <span className="font-display text-4xl text-oro-400/40">0{i + 1}</span>
+              <h3 className="mt-2 text-lg font-semibold">{t}</h3>
+              <p className="mt-1 text-sm leading-relaxed text-crema-muted">{d}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {/* BENEFICIOS */}
+      <section className="mx-auto max-w-7xl px-5 pt-16 sm:px-6 sm:pt-24">
+        <Encabezado titulo="Por qué IBARRA STORE" subtitulo="Nuestro compromiso" />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {tienda.beneficios.map((b, i) => {
+            const Icono = ICONOS_BENEFICIOS[i % ICONOS_BENEFICIOS.length] ?? IconoEscudo;
+            return (
+              <div key={b.titulo} className="flex gap-4 rounded-xl border border-white/5 bg-gradient-to-b from-cafe-850 to-cafe-900 p-5 sm:flex-col">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-oro-500/40 text-oro-300">
+                  <Icono className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="font-semibold">{b.titulo}</h3>
+                  <p className="mt-1 text-sm leading-relaxed text-crema-muted">{b.texto}</p>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
+      {/* NOSOTROS */}
+      <section id="nosotros" className="mx-auto max-w-7xl scroll-mt-24 px-5 pt-16 sm:px-6 sm:pt-24">
+        <div className="grid items-center overflow-hidden rounded-2xl border border-white/5 bg-cafe-900 md:grid-cols-2">
+          <img src="/marca/logo-640.webp" alt={`Logo ${tienda.nombre}`} loading="lazy" width={640} height={640} className="aspect-[4/3] w-full object-cover md:aspect-square" />
+          <div className="p-7 sm:p-12">
+            <p className="text-xs uppercase tracking-[0.3em] text-oro-400">Sobre nosotros</p>
+            <h2 className="mt-3 font-display text-3xl leading-tight sm:text-4xl">
+              {tienda.nombre} <span className="texto-oro">{tienda.firma}</span>
+            </h2>
+            <p className="mt-5 leading-relaxed text-crema/80">{tienda.sobreNosotros}</p>
+            <a
+              href={enlaceWhatsApp("Hola, quiero conocer más sobre IBARRA STORE.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex h-12 items-center gap-2 rounded-full bg-[#25d366] px-7 text-sm font-semibold text-white transition hover:brightness-110"
+            >
+              <IconoWhatsApp className="h-5 w-5" /> Escríbenos por WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}
+
+function Encabezado({ titulo, subtitulo }: { titulo: string; subtitulo: string }) {
+  return (
+    <div className="mb-7 text-center sm:mb-10">
+      <p className="text-[11px] uppercase tracking-[0.35em] text-oro-400/90">{subtitulo}</p>
+      <h2 className="mt-2 font-display text-[28px] tracking-wide sm:text-4xl">{titulo}</h2>
+      <div className="linea-oro mx-auto mt-4 w-24" />
     </div>
   );
 }
