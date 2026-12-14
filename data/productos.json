@@ -112,6 +112,34 @@
     }
   },
   {
+    "id": "IBS-006",
+    "referencia": "IBS-006",
+    "slug": "saint-laurent-tacon-opyum-negro",
+    "marca": "Saint Laurent",
+    "nombre": "Saint Laurent Tacón Opyum",
+    "color": "Negro",
+    "categoria": "tacones",
+    "genero": "dama",
+    "precio": 419900,
+    "precioAnterior": 699900,
+    "tallas": [],
+    "disponibilidad": "consultar",
+    "descripcion": "",
+    "destacado": false,
+    "publicado": true,
+    "imagenes": [
+      "saint-laurent-tacon-opyum-negro.jpg"
+    ],
+    "identificacion": {
+      "confianza": "alta",
+      "estado": "pendiente",
+      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#3",
+      "nombreCatalogoOriginal": "Saint Laurent Tacon Opyum negro",
+      "imagenFinalOriginal": null,
+      "notas": "Foto con marca enviada por el dueño. Costo proveedor 1 (Diamon Shoes): 320.000."
+    }
+  },
+  {
     "id": "IBS-007",
     "referencia": "IBS-007",
     "slug": "gucci-re-web-azul-marfil",
@@ -1562,32 +1590,6 @@
       "estado": "pendiente",
       "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9386.png#0",
       "nombreCatalogoOriginal": "Gucci Angelina sandalia plataforma negro blanco",
-      "imagenFinalOriginal": null,
-      "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
-    }
-  },
-  {
-    "id": "IBS-006",
-    "referencia": "IBS-006",
-    "slug": "saint-laurent-tacon-opyum-negro",
-    "marca": "Saint Laurent",
-    "nombre": "Saint Laurent Tacón Opyum",
-    "color": "Negro",
-    "categoria": "tacones",
-    "genero": "dama",
-    "precio": null,
-    "precioAnterior": null,
-    "tallas": [],
-    "disponibilidad": "consultar",
-    "descripcion": "",
-    "destacado": false,
-    "publicado": false,
-    "imagenes": [],
-    "identificacion": {
-      "confianza": "alta",
-      "estado": "pendiente",
-      "fuente": "01_IMAGENES_ORIGINALES/capturas/IMG_9385.png#3",
-      "nombreCatalogoOriginal": "Saint Laurent Tacon Opyum negro",
       "imagenFinalOriginal": null,
       "notas": "Sin imagen final con marca: se publicara cuando se agregue su imagen en imagenes/productos/."
     }
