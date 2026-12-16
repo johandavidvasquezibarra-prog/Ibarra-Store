@@ -64,7 +64,7 @@
       "L",
       "XL"
     ],
-    "zapatos": [
+    "botas": [
       "36",
       "37",
       "38",
@@ -89,9 +89,9 @@
       "mostrarSiempre": true
     },
     {
-      "id": "zapatos",
-      "nombre": "Zapatos",
-      "descripcion": "Botas y zapatos de diseño",
+      "id": "botas",
+      "nombre": "Botas",
+      "descripcion": "Botas de diseño para cada temporada",
       "mostrarSiempre": true
     },
     {
