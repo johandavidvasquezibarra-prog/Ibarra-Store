@@ -1,5 +1,8 @@
 # Instrucciones para Claude — IBARRA STORE
 
+## Idioma
+SIEMPRE responde al dueño en español, en todos los mensajes, sin excepción.
+
 ## Propósito de este chat
 Este chat es exclusivamente para el catálogo/tienda web IBARRA STORE: optimizarlo, mejorarlo, cambiarlo,
 perfeccionarlo, agregar o quitar referencias, ajustar diseño, precios, tallas, publicación, etc.
